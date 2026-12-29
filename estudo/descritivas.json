@@ -1,0 +1,252 @@
+{
+ "metodo": {
+  "quartis": "interpolação linear (tipo 7 de Hyndman-Fan; padrão do numpy e QUARTIL.INC do Excel)",
+  "bigodes": "Tukey, 1,5 x IIQ",
+  "desvio_padrao": "amostral (n-1)",
+  "moda_vazia": "nenhum valor se repete"
+ },
+ "dezenas_agrupadas": {
+  "n": 108,
+  "media": 29.676,
+  "mediana": 32.0,
+  "moda": [
+   10,
+   33
+  ],
+  "vezes_da_moda": 5,
+  "desvio_padrao_amostral": 17.9,
+  "min": 1,
+  "q1": 13.75,
+  "q3": 43.5,
+  "max": 60,
+  "iiq": 29.75,
+  "cerca_inferior": -30.875,
+  "cerca_superior": 88.125,
+  "bigode_inferior": 1,
+  "bigode_superior": 60,
+  "outliers": [],
+  "teorico": {
+   "media": 30.5,
+   "mediana": 30.5,
+   "desvio_padrao": 17.318,
+   "q1": 15.75,
+   "q3": 45.25
+  }
+ },
+ "frequencia_por_dezena": {
+  "n": 60,
+  "media": 1.8,
+  "mediana": 2.0,
+  "moda": [
+   1
+  ],
+  "vezes_da_moda": 21,
+  "desvio_padrao_amostral": 1.147,
+  "min": 0,
+  "q1": 1.0,
+  "q3": 3.0,
+  "max": 5,
+  "iiq": 2.0,
+  "cerca_inferior": -2.0,
+  "cerca_superior": 6.0,
+  "bigode_inferior": 0,
+  "bigode_superior": 5,
+  "outliers": [],
+  "teorico": {
+   "media": 1.8,
+   "desvio_padrao": 1.273
+  }
+ },
+ "soma_por_sorteio": {
+  "n": 18,
+  "media": 178.056,
+  "mediana": 174.5,
+  "moda": [
+   208
+  ],
+  "vezes_da_moda": 2,
+  "desvio_padrao_amostral": 40.619,
+  "min": 103,
+  "q1": 166.25,
+  "q3": 208.0,
+  "max": 231,
+  "iiq": 41.75,
+  "cerca_inferior": 103.625,
+  "cerca_superior": 270.625,
+  "bigode_inferior": 107,
+  "bigode_superior": 231,
+  "outliers": [
+   {
+    "valor": 103,
+    "rotulo": 2018
+   }
+  ],
+  "teorico": {
+   "media": 183,
+   "desvio_padrao": 40.583
+  }
+ },
+ "posicoes": {
+  "d1": {
+   "n": 18,
+   "media": 7.389,
+   "mediana": 4.5,
+   "moda": [
+    1,
+    3
+   ],
+   "vezes_da_moda": 3,
+   "desvio_padrao_amostral": 6.74,
+   "min": 1,
+   "q1": 2.25,
+   "q3": 11.5,
+   "max": 21,
+   "iiq": 9.25,
+   "cerca_inferior": -11.625,
+   "cerca_superior": 25.375,
+   "bigode_inferior": 1,
+   "bigode_superior": 21,
+   "outliers": [],
+   "teorico": {
+    "media": 8.714,
+    "desvio_padrao": 7.101
+   }
+  },
+  "d2": {
+   "n": 18,
+   "media": 16.278,
+   "mediana": 14.0,
+   "moda": [
+    5,
+    10,
+    11
+   ],
+   "vezes_da_moda": 2,
+   "desvio_padrao_amostral": 9.809,
+   "min": 4,
+   "q1": 10.0,
+   "q3": 23.0,
+   "max": 35,
+   "iiq": 13.0,
+   "cerca_inferior": -9.5,
+   "cerca_superior": 42.5,
+   "bigode_inferior": 4,
+   "bigode_superior": 35,
+   "outliers": [],
+   "teorico": {
+    "media": 17.429,
+    "desvio_padrao": 9.167
+   }
+  },
+  "d3": {
+   "n": 18,
+   "media": 25.0,
+   "mediana": 24.5,
+   "moda": [
+    10,
+    22,
+    33
+   ],
+   "vezes_da_moda": 2,
+   "desvio_padrao_amostral": 9.899,
+   "min": 10,
+   "q1": 19.5,
+   "q3": 33.0,
+   "max": 40,
+   "iiq": 13.5,
+   "cerca_inferior": -0.75,
+   "cerca_superior": 53.25,
+   "bigode_inferior": 10,
+   "bigode_superior": 40,
+   "outliers": [],
+   "teorico": {
+    "media": 26.143,
+    "desvio_padrao": 10.042
+   }
+  },
+  "d4": {
+   "n": 18,
+   "media": 33.556,
+   "mediana": 35.5,
+   "moda": [
+    32,
+    36
+   ],
+   "vezes_da_moda": 2,
+   "desvio_padrao_amostral": 9.745,
+   "min": 16,
+   "q1": 29.75,
+   "q3": 39.5,
+   "max": 51,
+   "iiq": 9.75,
+   "cerca_inferior": 15.125,
+   "cerca_superior": 54.125,
+   "bigode_inferior": 16,
+   "bigode_superior": 51,
+   "outliers": [],
+   "teorico": {
+    "media": 34.857,
+    "desvio_padrao": 10.042
+   }
+  },
+  "d5": {
+   "n": 18,
+   "media": 43.611,
+   "mediana": 46.0,
+   "moda": [
+    33,
+    41,
+    51
+   ],
+   "vezes_da_moda": 2,
+   "desvio_padrao_amostral": 11.035,
+   "min": 20,
+   "q1": 35.75,
+   "q3": 50.75,
+   "max": 59,
+   "iiq": 15.0,
+   "cerca_inferior": 13.25,
+   "cerca_superior": 73.25,
+   "bigode_inferior": 20,
+   "bigode_superior": 59,
+   "outliers": [],
+   "teorico": {
+    "media": 43.571,
+    "desvio_padrao": 9.167
+   }
+  },
+  "d6": {
+   "n": 18,
+   "media": 52.222,
+   "mediana": 55.5,
+   "moda": [
+    56
+   ],
+   "vezes_da_moda": 3,
+   "desvio_padrao_amostral": 7.833,
+   "min": 33,
+   "q1": 50.5,
+   "q3": 57.75,
+   "max": 60,
+   "iiq": 7.25,
+   "cerca_inferior": 39.625,
+   "cerca_superior": 68.625,
+   "bigode_inferior": 42,
+   "bigode_superior": 60,
+   "outliers": [
+    {
+     "valor": 37,
+     "rotulo": 2017
+    },
+    {
+     "valor": 33,
+     "rotulo": 2018
+    }
+   ],
+   "teorico": {
+    "media": 52.286,
+    "desvio_padrao": 7.101
+   }
+  }
+ }
+}

@@ -1,0 +1,6138 @@
+{
+ "meta": {
+  "semente": 20261228,
+  "n_monte_carlo": 200000,
+  "n_permutacoes": 200000,
+  "convencoes": "Mega da Virada: análise estatística reprodutível. Uso: python3 analise.py -> analise.json\n\nConvenções\n- H0: em cada sorteio, 6 dezenas distintas de 1..60, equiprováveis, sorteios independentes.\n- p-valor Monte Carlo = (k+1)/(N+1). \"superior\": P(T>=obs).\n  \"bilateral\": min(1, 2*min(p_superior, p_inferior)), empates contados nas duas caudas.\n- A família de Benjamini-Hochberg (BH) reúne os testes das seções 2 e 3 que estão em \"testes\".\n  As repetições por defasagem (1 a 5 anos) são exploratórias e ficam fora da família.\n- No backtest, \"frios\" e \"atrasados\" coincidem: sempre há 6 ou mais dezenas nunca sorteadas,\n  e as duas regras escolhem entre elas. Contam como uma só evidência.\n"
+ },
+ "principal_18": {
+  "n_sorteios": 18,
+  "anos": [
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "dezenas": [
+   {
+    "dezena": 1,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2008,
+     2014,
+     2024
+    ],
+    "ultimo_ano": 2024,
+    "sorteios_desde_a_ultima": 1,
+    "intervalos": [
+     6,
+     10
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 2,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2010,
+     2015
+    ],
+    "ultimo_ano": 2015,
+    "sorteios_desde_a_ultima": 10,
+    "intervalos": [
+     5
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 3,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2011,
+     2017,
+     2019
+    ],
+    "ultimo_ano": 2019,
+    "sorteios_desde_a_ultima": 6,
+    "intervalos": [
+     6,
+     2
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 4,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2011,
+     2022
+    ],
+    "ultimo_ano": 2022,
+    "sorteios_desde_a_ultima": 3,
+    "intervalos": [
+     11
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 5,
+    "freq": 4,
+    "categoria": "4 ou mais",
+    "anos": [
+     2014,
+     2016,
+     2018,
+     2022
+    ],
+    "ultimo_ano": 2022,
+    "sorteios_desde_a_ultima": 3,
+    "intervalos": [
+     2,
+     2,
+     4
+    ],
+    "p_individual_superior": 0.09819684142543739,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.02976190476190476,
+     "prob_no_sorteio_aprox": 0.17857142857142855,
+     "ic95_no_sorteio_aprox": [
+      0.05874911126400323,
+      0.3611335436376838
+     ],
+     "prob_posterior_acima_do_uniforme": 0.8518525684337347
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01977401129943503,
+     "prob_no_sorteio_aprox": 0.11864406779661019,
+     "ic95_no_sorteio_aprox": [
+      0.06520305443292278,
+      0.1874281952322454
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7052524160612315
+    }
+   },
+   {
+    "dezena": 6,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2017
+    ],
+    "ultimo_ano": 2017,
+    "sorteios_desde_a_ultima": 8,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 7,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.005952380952380952,
+     "prob_no_sorteio_aprox": 0.03571428571428571,
+     "ic95_no_sorteio_aprox": [
+      0.0009095528962396648,
+      0.13108152498367082
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06039863589382847
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014124293785310734,
+     "prob_no_sorteio_aprox": 0.0847457627118644,
+     "ic95_no_sorteio_aprox": [
+      0.040818072225948784,
+      0.14416297823186325
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2596787340210337
+    }
+   },
+   {
+    "dezena": 8,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.005952380952380952,
+     "prob_no_sorteio_aprox": 0.03571428571428571,
+     "ic95_no_sorteio_aprox": [
+      0.0009095528962396648,
+      0.13108152498367082
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06039863589382847
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014124293785310734,
+     "prob_no_sorteio_aprox": 0.0847457627118644,
+     "ic95_no_sorteio_aprox": [
+      0.040818072225948784,
+      0.14416297823186325
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2596787340210337
+    }
+   },
+   {
+    "dezena": 9,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2025
+    ],
+    "ultimo_ano": 2025,
+    "sorteios_desde_a_ultima": 0,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 10,
+    "freq": 5,
+    "categoria": "4 ou mais",
+    "anos": [
+     2009,
+     2010,
+     2017,
+     2018,
+     2022
+    ],
+    "ultimo_ano": 2022,
+    "sorteios_desde_a_ultima": 3,
+    "intervalos": [
+     1,
+     7,
+     1,
+     4
+    ],
+    "p_individual_superior": 0.028193856513256725,
+    "p_individual_bh": 0.8458156953977017,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.03571428571428571,
+     "prob_no_sorteio_aprox": 0.21428571428571427,
+     "ic95_no_sorteio_aprox": [
+      0.07978275259929771,
+      0.41090620420657964
+     ],
+     "prob_posterior_acima_do_uniforme": 0.9379372310597253
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.0211864406779661,
+     "prob_no_sorteio_aprox": 0.1271186440677966,
+     "ic95_no_sorteio_aprox": [
+      0.07153271208366965,
+      0.19800809808946124
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7928949593751687
+    }
+   },
+   {
+    "dezena": 11,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2008,
+     2014,
+     2016
+    ],
+    "ultimo_ano": 2016,
+    "sorteios_desde_a_ultima": 9,
+    "intervalos": [
+     6,
+     2
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 12,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2018,
+     2021
+    ],
+    "ultimo_ano": 2021,
+    "sorteios_desde_a_ultima": 4,
+    "intervalos": [
+     3
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 13,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2025
+    ],
+    "ultimo_ano": 2025,
+    "sorteios_desde_a_ultima": 0,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 14,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2012
+    ],
+    "ultimo_ano": 2012,
+    "sorteios_desde_a_ultima": 13,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 15,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2021
+    ],
+    "ultimo_ano": 2021,
+    "sorteios_desde_a_ultima": 4,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 16,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2014
+    ],
+    "ultimo_ano": 2014,
+    "sorteios_desde_a_ultima": 11,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 17,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2017,
+     2020,
+     2024
+    ],
+    "ultimo_ano": 2024,
+    "sorteios_desde_a_ultima": 1,
+    "intervalos": [
+     3,
+     4
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 18,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2015,
+     2018
+    ],
+    "ultimo_ano": 2018,
+    "sorteios_desde_a_ultima": 7,
+    "intervalos": [
+     3
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 19,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2024
+    ],
+    "ultimo_ano": 2024,
+    "sorteios_desde_a_ultima": 1,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 20,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2013,
+     2014,
+     2020
+    ],
+    "ultimo_ano": 2020,
+    "sorteios_desde_a_ultima": 5,
+    "intervalos": [
+     1,
+     6
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 21,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2023,
+     2025
+    ],
+    "ultimo_ano": 2025,
+    "sorteios_desde_a_ultima": 0,
+    "intervalos": [
+     2
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 22,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2016,
+     2020
+    ],
+    "ultimo_ano": 2020,
+    "sorteios_desde_a_ultima": 5,
+    "intervalos": [
+     4
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 23,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2021
+    ],
+    "ultimo_ano": 2021,
+    "sorteios_desde_a_ultima": 4,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 24,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2016,
+     2023
+    ],
+    "ultimo_ano": 2023,
+    "sorteios_desde_a_ultima": 2,
+    "intervalos": [
+     7
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 25,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2018
+    ],
+    "ultimo_ano": 2018,
+    "sorteios_desde_a_ultima": 7,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 26,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2008
+    ],
+    "ultimo_ano": 2008,
+    "sorteios_desde_a_ultima": 17,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 27,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2009
+    ],
+    "ultimo_ano": 2009,
+    "sorteios_desde_a_ultima": 16,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 28,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.005952380952380952,
+     "prob_no_sorteio_aprox": 0.03571428571428571,
+     "ic95_no_sorteio_aprox": [
+      0.0009095528962396648,
+      0.13108152498367082
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06039863589382847
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014124293785310734,
+     "prob_no_sorteio_aprox": 0.0847457627118644,
+     "ic95_no_sorteio_aprox": [
+      0.040818072225948784,
+      0.14416297823186325
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2596787340210337
+    }
+   },
+   {
+    "dezena": 29,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2011,
+     2024
+    ],
+    "ultimo_ano": 2024,
+    "sorteios_desde_a_ultima": 1,
+    "intervalos": [
+     13
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 30,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2013
+    ],
+    "ultimo_ano": 2013,
+    "sorteios_desde_a_ultima": 12,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 31,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2015
+    ],
+    "ultimo_ano": 2015,
+    "sorteios_desde_a_ultima": 10,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 32,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2012,
+     2021,
+     2025
+    ],
+    "ultimo_ano": 2025,
+    "sorteios_desde_a_ultima": 0,
+    "intervalos": [
+     9,
+     4
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 33,
+    "freq": 5,
+    "categoria": "4 ou mais",
+    "anos": [
+     2012,
+     2018,
+     2021,
+     2023,
+     2025
+    ],
+    "ultimo_ano": 2025,
+    "sorteios_desde_a_ultima": 0,
+    "intervalos": [
+     6,
+     3,
+     2,
+     2
+    ],
+    "p_individual_superior": 0.028193856513256725,
+    "p_individual_bh": 0.8458156953977017,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.03571428571428571,
+     "prob_no_sorteio_aprox": 0.21428571428571427,
+     "ic95_no_sorteio_aprox": [
+      0.07978275259929771,
+      0.41090620420657964
+     ],
+     "prob_posterior_acima_do_uniforme": 0.9379372310597253
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.0211864406779661,
+     "prob_no_sorteio_aprox": 0.1271186440677966,
+     "ic95_no_sorteio_aprox": [
+      0.07153271208366965,
+      0.19800809808946124
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7928949593751687
+    }
+   },
+   {
+    "dezena": 34,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2010,
+     2017,
+     2022
+    ],
+    "ultimo_ano": 2022,
+    "sorteios_desde_a_ultima": 3,
+    "intervalos": [
+     7,
+     5
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 35,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2019,
+     2020
+    ],
+    "ultimo_ano": 2020,
+    "sorteios_desde_a_ultima": 5,
+    "intervalos": [
+     1
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 36,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2011,
+     2012,
+     2013
+    ],
+    "ultimo_ano": 2013,
+    "sorteios_desde_a_ultima": 12,
+    "intervalos": [
+     1,
+     1
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 37,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2010,
+     2017
+    ],
+    "ultimo_ano": 2017,
+    "sorteios_desde_a_ultima": 8,
+    "intervalos": [
+     7
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 38,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2013,
+     2019
+    ],
+    "ultimo_ano": 2019,
+    "sorteios_desde_a_ultima": 6,
+    "intervalos": [
+     6
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 39,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.005952380952380952,
+     "prob_no_sorteio_aprox": 0.03571428571428571,
+     "ic95_no_sorteio_aprox": [
+      0.0009095528962396648,
+      0.13108152498367082
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06039863589382847
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014124293785310734,
+     "prob_no_sorteio_aprox": 0.0847457627118644,
+     "ic95_no_sorteio_aprox": [
+      0.040818072225948784,
+      0.14416297823186325
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2596787340210337
+    }
+   },
+   {
+    "dezena": 40,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2009,
+     2019
+    ],
+    "ultimo_ano": 2019,
+    "sorteios_desde_a_ultima": 6,
+    "intervalos": [
+     10
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 41,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2012,
+     2020,
+     2023
+    ],
+    "ultimo_ano": 2023,
+    "sorteios_desde_a_ultima": 2,
+    "intervalos": [
+     8,
+     3
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 42,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2015,
+     2020
+    ],
+    "ultimo_ano": 2020,
+    "sorteios_desde_a_ultima": 5,
+    "intervalos": [
+     5
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 43,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2010
+    ],
+    "ultimo_ano": 2010,
+    "sorteios_desde_a_ultima": 15,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 44,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.005952380952380952,
+     "prob_no_sorteio_aprox": 0.03571428571428571,
+     "ic95_no_sorteio_aprox": [
+      0.0009095528962396648,
+      0.13108152498367082
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06039863589382847
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014124293785310734,
+     "prob_no_sorteio_aprox": 0.0847457627118644,
+     "ic95_no_sorteio_aprox": [
+      0.040818072225948784,
+      0.14416297823186325
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2596787340210337
+    }
+   },
+   {
+    "dezena": 45,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2011
+    ],
+    "ultimo_ano": 2011,
+    "sorteios_desde_a_ultima": 14,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 46,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2009,
+     2021
+    ],
+    "ultimo_ano": 2021,
+    "sorteios_desde_a_ultima": 4,
+    "intervalos": [
+     12
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 47,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2013
+    ],
+    "ultimo_ano": 2013,
+    "sorteios_desde_a_ultima": 12,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 48,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2023
+    ],
+    "ultimo_ano": 2023,
+    "sorteios_desde_a_ultima": 2,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 49,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2009
+    ],
+    "ultimo_ano": 2009,
+    "sorteios_desde_a_ultima": 16,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 50,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2010,
+     2024
+    ],
+    "ultimo_ano": 2024,
+    "sorteios_desde_a_ultima": 1,
+    "intervalos": [
+     14
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 51,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2008,
+     2015,
+     2016
+    ],
+    "ultimo_ano": 2016,
+    "sorteios_desde_a_ultima": 9,
+    "intervalos": [
+     7,
+     1
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 52,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2012
+    ],
+    "ultimo_ano": 2012,
+    "sorteios_desde_a_ultima": 13,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 53,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2013,
+     2016
+    ],
+    "ultimo_ano": 2016,
+    "sorteios_desde_a_ultima": 9,
+    "intervalos": [
+     3
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 54,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.005952380952380952,
+     "prob_no_sorteio_aprox": 0.03571428571428571,
+     "ic95_no_sorteio_aprox": [
+      0.0009095528962396648,
+      0.13108152498367082
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06039863589382847
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014124293785310734,
+     "prob_no_sorteio_aprox": 0.0847457627118644,
+     "ic95_no_sorteio_aprox": [
+      0.040818072225948784,
+      0.14416297823186325
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2596787340210337
+    }
+   },
+   {
+    "dezena": 55,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2011
+    ],
+    "ultimo_ano": 2011,
+    "sorteios_desde_a_ultima": 14,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   },
+   {
+    "dezena": 56,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2014,
+     2015,
+     2023
+    ],
+    "ultimo_ano": 2023,
+    "sorteios_desde_a_ultima": 2,
+    "intervalos": [
+     1,
+     8
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 57,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2019,
+     2024
+    ],
+    "ultimo_ano": 2024,
+    "sorteios_desde_a_ultima": 1,
+    "intervalos": [
+     5
+    ],
+    "p_individual_superior": 0.5497160941090027,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.017857142857142856,
+     "prob_no_sorteio_aprox": 0.10714285714285714,
+     "ic95_no_sorteio_aprox": [
+      0.02232033564231751,
+      0.25554077647302514
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4718589207505502
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01694915254237288,
+     "prob_no_sorteio_aprox": 0.1016949152542373,
+     "ic95_no_sorteio_aprox": [
+      0.052801386188170575,
+      0.16600777012694617
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4858213480861305
+    }
+   },
+   {
+    "dezena": 58,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2009,
+     2019,
+     2022
+    ],
+    "ultimo_ano": 2022,
+    "sorteios_desde_a_ultima": 3,
+    "intervalos": [
+     10,
+     3
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 59,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2008,
+     2022,
+     2025
+    ],
+    "ultimo_ano": 2025,
+    "sorteios_desde_a_ultima": 0,
+    "intervalos": [
+     14,
+     3
+    ],
+    "p_individual_superior": 0.266204005214671,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.023809523809523808,
+     "prob_no_sorteio_aprox": 0.14285714285714285,
+     "ic95_no_sorteio_aprox": [
+      0.03938301357029926,
+      0.3095935327570968
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6960551728836291
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018361581920903956,
+     "prob_no_sorteio_aprox": 0.11016949152542374,
+     "ic95_no_sorteio_aprox": [
+      0.058956081813469965,
+      0.17676469478388243
+     ],
+     "prob_posterior_acima_do_uniforme": 0.6009401094656807
+    }
+   },
+   {
+    "dezena": 60,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2008
+    ],
+    "ultimo_ano": 2008,
+    "sorteios_desde_a_ultima": 17,
+    "intervalos": [],
+    "p_individual_superior": 0.8499053647030009,
+    "p_individual_bh": 0.9443392941144455,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.011904761904761904,
+     "prob_no_sorteio_aprox": 0.07142857142857142,
+     "ic95_no_sorteio_aprox": [
+      0.008721959292079735,
+      0.19746022214166248
+     ],
+     "prob_posterior_acima_do_uniforme": 0.2313574866441565
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.015536723163841809,
+     "prob_no_sorteio_aprox": 0.09322033898305085,
+     "ic95_no_sorteio_aprox": [
+      0.04675060212938428,
+      0.15514546410775562
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3687177804758983
+    }
+   }
+  ],
+  "categorias": {
+   "nunca": {
+    "observado": 6,
+    "esperado": 9.01689,
+    "esperado_exato": 9.005678117819949,
+    "faixa95_acaso": [
+     5.0,
+     13.0
+    ],
+    "dezenas": [
+     7,
+     8,
+     28,
+     39,
+     44,
+     54
+    ]
+   },
+   "1 vez": {
+    "observado": 21,
+    "esperado": 17.994585,
+    "esperado_exato": 18.011356235639894,
+    "faixa95_acaso": [
+     12.0,
+     24.0
+    ],
+    "dezenas": [
+     6,
+     9,
+     13,
+     14,
+     15,
+     16,
+     19,
+     23,
+     25,
+     26,
+     27,
+     30,
+     31,
+     43,
+     45,
+     47,
+     48,
+     49,
+     52,
+     55,
+     60
+    ]
+   },
+   "2 vezes": {
+    "observado": 17,
+    "esperado": 17.01709,
+    "esperado_exato": 17.010725333659902,
+    "faixa95_acaso": [
+     10.0,
+     24.0
+    ],
+    "dezenas": [
+     2,
+     4,
+     12,
+     18,
+     21,
+     22,
+     24,
+     29,
+     35,
+     37,
+     38,
+     40,
+     42,
+     46,
+     50,
+     53,
+     57
+    ]
+   },
+   "3 vezes": {
+    "observado": 13,
+    "esperado": 10.07856,
+    "esperado_exato": 10.08042982735401,
+    "faixa95_acaso": [
+     5.0,
+     15.0
+    ],
+    "dezenas": [
+     1,
+     3,
+     11,
+     17,
+     20,
+     32,
+     34,
+     36,
+     41,
+     51,
+     56,
+     58,
+     59
+    ]
+   },
+   "4 ou mais": {
+    "observado": 3,
+    "esperado": 5.892875,
+    "esperado_exato": 5.891810485526243,
+    "faixa95_acaso": [
+     3.0,
+     9.0
+    ],
+    "dezenas": [
+     5,
+     10,
+     33
+    ]
+   }
+  },
+  "testes": {
+   "qui2_uniformidade": {
+    "observado": 43.111111111111114,
+    "esperado": 54.03627222222222,
+    "faixa95_acaso": [
+     36.44444444444446,
+     75.33333333333333
+    ],
+    "cauda": "superior",
+    "p": 0.8912505437472813,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "frequencia_maxima": {
+    "observado": 5.0,
+    "esperado": 5.269595,
+    "faixa95_acaso": [
+     4.0,
+     7.0
+    ],
+    "cauda": "superior",
+    "p": 0.8565357173214134,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "nunca_sorteados": {
+    "observado": 6.0,
+    "esperado": 9.01689,
+    "faixa95_acaso": [
+     5.0,
+     13.0
+    ],
+    "cauda": "bilateral",
+    "p": 0.2566487167564162,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "repeticoes_ano_seguinte": {
+    "observado": 8.0,
+    "esperado": 10.210505,
+    "faixa95_acaso": [
+     5.0,
+     16.0
+    ],
+    "cauda": "bilateral",
+    "p": 0.5733371333143334,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "pares_de_numeros_vizinhos": {
+    "observado": 9.0,
+    "esperado": 8.994685,
+    "faixa95_acaso": [
+     4.0,
+     15.0
+    ],
+    "cauda": "bilateral",
+    "p": 1.0,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "total_de_pares_(even)": {
+    "observado": 53.0,
+    "esperado": 54.006235,
+    "faixa95_acaso": [
+     44.0,
+     64.0
+    ],
+    "cauda": "bilateral",
+    "p": 0.9196654016729916,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "total_baixos_1a30": {
+    "observado": 52.0,
+    "esperado": 54.01721,
+    "faixa95_acaso": [
+     44.0,
+     64.0
+    ],
+    "cauda": "bilateral",
+    "p": 0.7599362003189984,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "qui2_dezenas_1-10..51-60": {
+    "observado": 4.222222222222221,
+    "esperado": 4.578846666666666,
+    "faixa95_acaso": [
+     0.7777777777777778,
+     11.777777777777777
+    ],
+    "cauda": "superior",
+    "p": 0.47457762711186446,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "soma_media": {
+    "observado": 178.05555555555554,
+    "esperado": 182.9826980555556,
+    "faixa95_acaso": [
+     164.16666666666666,
+     201.77777777777777
+    ],
+    "cauda": "bilateral",
+    "p": 0.607156964215179,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "amplitude_media": {
+    "observado": 44.833333333333336,
+    "esperado": 43.57188333333333,
+    "faixa95_acaso": [
+     39.22222222222222,
+     47.666666666666664
+    ],
+    "cauda": "bilateral",
+    "p": 0.579717101414493,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "dupla_mais_frequente": {
+    "observado": 3.0,
+    "esperado": 2.557585,
+    "faixa95_acaso": [
+     2.0,
+     3.0
+    ],
+    "cauda": "superior",
+    "p": 0.5325273373633131,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "tendencia_da_soma_por_ano": {
+    "observado": -1.501547987616099,
+    "esperado": -0.002354313725490206,
+    "faixa95_acaso": [
+     -3.565531475748194,
+     3.584107327141383
+    ],
+    "cauda": "bilateral",
+    "p": 0.43152784236078817,
+    "metodo": "permutação dos anos",
+    "p_bh": 1.0
+   },
+   "spearman_soma_x_ano": {
+    "observado": -0.28394428151515916,
+    "esperado": -0.00032235936149251017,
+    "faixa95_acaso": [
+     -0.4687661956650264,
+     0.4708312449851367
+    ],
+    "cauda": "bilateral",
+    "p": 0.2518587407062965,
+    "metodo": "permutação dos anos",
+    "p_bh": 1.0
+   },
+   "autocorrelacao_lag1_da_soma": {
+    "observado": -0.018360872275953274,
+    "esperado": -0.05514972246045219,
+    "faixa95_acaso": [
+     -0.464299816304348,
+     0.3776712125123433
+    ],
+    "cauda": "bilateral",
+    "p": 0.8588857055714721,
+    "metodo": "permutação dos anos",
+    "p_bh": 1.0
+   },
+   "sequencias_(runs)_da_soma": {
+    "observado": 10.0,
+    "esperado": 10.00007,
+    "faixa95_acaso": [
+     6.0,
+     14.0
+    ],
+    "cauda": "bilateral",
+    "p": 1.0,
+    "metodo": "permutação dos anos",
+    "p_bh": 1.0
+   },
+   "intervalo_medio_entre_aparicoes": {
+    "observado": 5.111111111111111,
+    "esperado": 4.9608223148148145,
+    "faixa95_acaso": [
+     4.2592592592592595,
+     5.611111111111111
+    ],
+    "cauda": "bilateral",
+    "p": 0.6954665226673866,
+    "metodo": "permutação dos anos",
+    "p_bh": 1.0
+   },
+   "correlacao_freq_1a_x_2a_metade": {
+    "observado": -0.12772345748286518,
+    "esperado": -0.11016316060899928,
+    "faixa95_acaso": [
+     -0.278332142135713,
+     0.06595896155797894
+    ],
+    "cauda": "bilateral",
+    "p": 0.7935960320198399,
+    "metodo": "permutação dos anos",
+    "p_bh": 1.0
+   }
+  },
+  "repeticoes_por_defasagem": {
+   "1": {
+    "observado": 8.0,
+    "esperado": 9.10728,
+    "faixa95_acaso": [
+     4.0,
+     15.0
+    ],
+    "cauda": "bilateral",
+    "p": 0.8547457262713687,
+    "metodo": "permutação dos anos"
+   },
+   "2": {
+    "observado": 8.0,
+    "esperado": 8.576225,
+    "faixa95_acaso": [
+     4.0,
+     14.0
+    ],
+    "cauda": "bilateral",
+    "p": 1.0,
+    "metodo": "permutação dos anos"
+   },
+   "3": {
+    "observado": 8.0,
+    "esperado": 8.050865,
+    "faixa95_acaso": [
+     3.0,
+     13.0
+    ],
+    "cauda": "bilateral",
+    "p": 1.0,
+    "metodo": "permutação dos anos"
+   },
+   "4": {
+    "observado": 7.0,
+    "esperado": 7.50886,
+    "faixa95_acaso": [
+     3.0,
+     13.0
+    ],
+    "cauda": "bilateral",
+    "p": 1.0,
+    "metodo": "permutação dos anos"
+   },
+   "5": {
+    "observado": 6.0,
+    "esperado": 6.96378,
+    "faixa95_acaso": [
+     3.0,
+     12.0
+    ],
+    "cauda": "bilateral",
+    "p": 0.8844955775221124,
+    "metodo": "permutação dos anos"
+   }
+  },
+  "duplas_mais_frequentes": [
+   {
+    "dupla": [
+     10,
+     34
+    ],
+    "vezes": 3
+   },
+   {
+    "dupla": [
+     32,
+     33
+    ],
+    "vezes": 3
+   }
+  ],
+  "repeticoes_entre_anos": {
+   "2008-2009": [],
+   "2009-2010": [
+    10
+   ],
+   "2010-2011": [],
+   "2011-2012": [
+    36
+   ],
+   "2012-2013": [
+    36
+   ],
+   "2013-2014": [
+    20
+   ],
+   "2014-2015": [
+    56
+   ],
+   "2015-2016": [
+    51
+   ],
+   "2016-2017": [],
+   "2017-2018": [
+    10
+   ],
+   "2018-2019": [],
+   "2019-2020": [
+    35
+   ],
+   "2020-2021": [],
+   "2021-2022": [],
+   "2022-2023": [],
+   "2023-2024": [],
+   "2024-2025": []
+  },
+  "por_ano": [
+   {
+    "ano": 2008,
+    "soma": 208,
+    "pares": 2,
+    "baixos": 3,
+    "amplitude": 59
+   },
+   {
+    "ano": 2009,
+    "soma": 230,
+    "pares": 4,
+    "baixos": 2,
+    "amplitude": 48
+   },
+   {
+    "ano": 2010,
+    "soma": 176,
+    "pares": 4,
+    "baixos": 2,
+    "amplitude": 48
+   },
+   {
+    "ano": 2011,
+    "soma": 172,
+    "pares": 2,
+    "baixos": 3,
+    "amplitude": 52
+   },
+   {
+    "ano": 2012,
+    "soma": 208,
+    "pares": 4,
+    "baixos": 1,
+    "amplitude": 38
+   },
+   {
+    "ano": 2013,
+    "soma": 224,
+    "pares": 4,
+    "baixos": 2,
+    "amplitude": 33
+   },
+   {
+    "ano": 2014,
+    "soma": 109,
+    "pares": 3,
+    "baixos": 5,
+    "amplitude": 55
+   },
+   {
+    "ano": 2015,
+    "soma": 200,
+    "pares": 4,
+    "baixos": 2,
+    "amplitude": 54
+   },
+   {
+    "ano": 2016,
+    "soma": 166,
+    "pares": 2,
+    "baixos": 4,
+    "amplitude": 48
+   },
+   {
+    "ano": 2017,
+    "soma": 107,
+    "pares": 3,
+    "baixos": 4,
+    "amplitude": 34
+   },
+   {
+    "ano": 2018,
+    "soma": 103,
+    "pares": 3,
+    "baixos": 5,
+    "amplitude": 28
+   },
+   {
+    "ano": 2019,
+    "soma": 231,
+    "pares": 3,
+    "baixos": 1,
+    "amplitude": 55
+   },
+   {
+    "ano": 2020,
+    "soma": 177,
+    "pares": 3,
+    "baixos": 3,
+    "amplitude": 25
+   },
+   {
+    "ano": 2021,
+    "soma": 161,
+    "pares": 3,
+    "baixos": 3,
+    "amplitude": 34
+   },
+   {
+    "ano": 2022,
+    "soma": 170,
+    "pares": 4,
+    "baixos": 3,
+    "amplitude": 55
+   },
+   {
+    "ano": 2023,
+    "soma": 223,
+    "pares": 3,
+    "baixos": 2,
+    "amplitude": 35
+   },
+   {
+    "ano": 2024,
+    "soma": 173,
+    "pares": 1,
+    "baixos": 4,
+    "amplitude": 56
+   },
+   {
+    "ano": 2025,
+    "soma": 167,
+    "pares": 1,
+    "baixos": 3,
+    "amplitude": 50
+   }
+  ],
+  "bayes": {
+   "priori": "Dirichlet simétrica, alfa=1 (principal) e alfa=10 (cética)",
+   "aproximacao": "multinomial de 6n bolas com reposição; o sorteio real é sem reposição, logo prob. no sorteio ~ 6*theta e intervalos levemente largos",
+   "fator_bayes_uniforme_sobre_dirichlet": {
+    "1": 16700463.768639699,
+    "10": 4.850229035051011,
+    "100": 1.1560152188679997
+   }
+  },
+  "backtest": {
+   "treino_minimo_3": {
+    "primeiro_ano_testado": 2011,
+    "sorteios_testados": 15,
+    "esperado_ao_acaso": 0.6,
+    "estrategias": {
+     "quentes": {
+      "acertos_medios": 0.5403196325776971,
+      "ic95_bootstrap": [
+       0.2728576316156961,
+       0.8355220174091142
+      ],
+      "faixa95_acaso": [
+       0.3354969290715259,
+       0.9044442402728692
+      ],
+      "p_bilateral": 0.7030259394812104,
+      "acertos_por_ano": {
+       "2011": 0.0,
+       "2012": 0.227,
+       "2013": 1.0,
+       "2014": 0.387,
+       "2015": 0.097,
+       "2016": 1.429,
+       "2017": 0.429,
+       "2018": 1.222,
+       "2019": 0.1,
+       "2020": 0.0,
+       "2021": 0.0,
+       "2022": 1.714,
+       "2023": 0.5,
+       "2024": 0.0,
+       "2025": 1.0
+      },
+      "p_bh": 0.7707445851082978
+     },
+     "frios": {
+      "acertos_medios": 0.7261152888129272,
+      "ic95_bootstrap": [
+       0.5402578968522341,
+       0.9033543876577033
+      ],
+      "faixa95_acaso": [
+       0.40908716757123764,
+       0.8053584794727738
+      ],
+      "p_bilateral": 0.21887562248755024,
+      "acertos_por_ano": {
+       "2011": 0.837,
+       "2012": 0.811,
+       "2013": 0.938,
+       "2014": 0.667,
+       "2015": 0.75,
+       "2016": 0.571,
+       "2017": 0.632,
+       "2018": 0.706,
+       "2019": 0.8,
+       "2020": 0.0,
+       "2021": 0.923,
+       "2022": 0.0,
+       "2023": 1.091,
+       "2024": 0.667,
+       "2025": 1.5
+      },
+      "p_bh": 0.5471890562188756
+     },
+     "atrasados": {
+      "acertos_medios": 0.7261152888129272,
+      "ic95_bootstrap": [
+       0.5405867622357695,
+       0.9037876096008431
+      ],
+      "faixa95_acaso": [
+       0.40908716757123764,
+       0.8053584794727738
+      ],
+      "p_bilateral": 0.21887562248755024,
+      "acertos_por_ano": {
+       "2011": 0.837,
+       "2012": 0.811,
+       "2013": 0.938,
+       "2014": 0.667,
+       "2015": 0.75,
+       "2016": 0.571,
+       "2017": 0.632,
+       "2018": 0.706,
+       "2019": 0.8,
+       "2020": 0.0,
+       "2021": 0.923,
+       "2022": 0.0,
+       "2023": 1.091,
+       "2024": 0.667,
+       "2025": 1.5
+      },
+      "p_bh": 0.5471890562188756
+     },
+     "regressao_logistica": {
+      "acertos_medios": 0.46489138545064096,
+      "ic95_bootstrap": [
+       0.25952624925718737,
+       0.6768846883465602
+      ],
+      "faixa95_acaso": [
+       0.3329590437789582,
+       0.9060849548021787
+      ],
+      "p_bilateral": 0.3659126817463651,
+      "acertos_por_ano": {
+       "2011": 0.14,
+       "2012": 0.811,
+       "2013": 0.938,
+       "2014": 1.111,
+       "2015": 0.75,
+       "2016": 0.286,
+       "2017": 0.421,
+       "2018": 0.118,
+       "2019": 0.4,
+       "2020": 1.0,
+       "2021": 0.0,
+       "2022": 0.0,
+       "2023": 1.0,
+       "2024": 0.0,
+       "2025": 0.0
+      },
+      "log_loss": 0.3292281252612851,
+      "log_loss_constante_0.1": 0.3250829733914482,
+      "p_bh": 0.6098544695772752
+     },
+     "random_forest": {
+      "acertos_medios": 0.5526765030336459,
+      "ic95_bootstrap": [
+       0.3509352515781087,
+       0.7491397775326347
+      ],
+      "faixa95_acaso": [
+       0.343076126165412,
+       0.8918655946959518
+      ],
+      "p_bilateral": 0.7707445851082978,
+      "acertos_por_ano": {
+       "2011": 0.735,
+       "2012": 0.811,
+       "2013": 0.938,
+       "2014": 0.667,
+       "2015": 0.75,
+       "2016": 0.19,
+       "2017": 0.8,
+       "2018": 0.4,
+       "2019": 1.0,
+       "2020": 1.0,
+       "2021": 1.0,
+       "2022": 0.0,
+       "2023": 0.0,
+       "2024": 0.0,
+       "2025": 0.0
+      },
+      "log_loss": 0.3347502266704551,
+      "log_loss_constante_0.1": 0.3250829733914482,
+      "p_bh": 0.7707445851082978
+     }
+    }
+   },
+   "treino_minimo_5": {
+    "primeiro_ano_testado": 2013,
+    "sorteios_testados": 13,
+    "esperado_ao_acaso": 0.6,
+    "estrategias": {
+     "quentes": {
+      "acertos_medios": 0.6059632124148253,
+      "ic95_bootstrap": [
+       0.30340304856433886,
+       0.9320965772578677
+      ],
+      "faixa95_acaso": [
+       0.3032617926600557,
+       0.9396559092961078
+      ],
+      "p_bilateral": 0.9355012899742006,
+      "acertos_por_ano": {
+       "2013": 1.0,
+       "2014": 0.387,
+       "2015": 0.097,
+       "2016": 1.429,
+       "2017": 0.429,
+       "2018": 1.222,
+       "2019": 0.1,
+       "2020": 0.0,
+       "2021": 0.0,
+       "2022": 1.714,
+       "2023": 0.5,
+       "2024": 0.0,
+       "2025": 1.0
+      },
+      "p_bh": 0.9355012899742006
+     },
+     "frios": {
+      "acertos_medios": 0.7110545553121168,
+      "ic95_bootstrap": [
+       0.4995537357379463,
+       0.9179336269628602
+      ],
+      "faixa95_acaso": [
+       0.38219139838654903,
+       0.8380169566647002
+      ],
+      "p_bilateral": 0.34279314413711726,
+      "acertos_por_ano": {
+       "2013": 0.938,
+       "2014": 0.667,
+       "2015": 0.75,
+       "2016": 0.571,
+       "2017": 0.632,
+       "2018": 0.706,
+       "2019": 0.8,
+       "2020": 0.0,
+       "2021": 0.923,
+       "2022": 0.0,
+       "2023": 1.091,
+       "2024": 0.667,
+       "2025": 1.5
+      },
+      "p_bh": 0.6936527936107945
+     },
+     "atrasados": {
+      "acertos_medios": 0.7110545553121168,
+      "ic95_bootstrap": [
+       0.4993928468976844,
+       0.9167733076639959
+      ],
+      "faixa95_acaso": [
+       0.38219139838654903,
+       0.8380169566647002
+      ],
+      "p_bilateral": 0.34279314413711726,
+      "acertos_por_ano": {
+       "2013": 0.938,
+       "2014": 0.667,
+       "2015": 0.75,
+       "2016": 0.571,
+       "2017": 0.632,
+       "2018": 0.706,
+       "2019": 0.8,
+       "2020": 0.0,
+       "2021": 0.923,
+       "2022": 0.0,
+       "2023": 1.091,
+       "2024": 0.667,
+       "2025": 1.5
+      },
+      "p_bh": 0.6936527936107945
+     },
+     "regressao_logistica": {
+      "acertos_medios": 0.4633096220944518,
+      "ic95_bootstrap": [
+       0.23623473275950055,
+       0.6934526904553995
+      ],
+      "faixa95_acaso": [
+       0.30626701354873237,
+       0.9345362640064504
+      ],
+      "p_bilateral": 0.4161916761664767,
+      "acertos_por_ano": {
+       "2013": 0.938,
+       "2014": 1.111,
+       "2015": 0.75,
+       "2016": 0.286,
+       "2017": 0.421,
+       "2018": 0.118,
+       "2019": 0.4,
+       "2020": 1.0,
+       "2021": 0.0,
+       "2022": 0.0,
+       "2023": 1.0,
+       "2024": 0.0,
+       "2025": 0.0
+      },
+      "log_loss": 0.3322680996531304,
+      "log_loss_constante_0.1": 0.3250829733914482,
+      "p_bh": 0.6936527936107945
+     },
+     "random_forest": {
+      "acertos_medios": 0.5188186813186813,
+      "ic95_bootstrap": [
+       0.2918956043956044,
+       0.7396520146520147
+      ],
+      "faixa95_acaso": [
+       0.3047982999906077,
+       0.939673147365455
+      ],
+      "p_bilateral": 0.6441471170576588,
+      "acertos_por_ano": {
+       "2013": 0.938,
+       "2014": 0.667,
+       "2015": 0.75,
+       "2016": 0.19,
+       "2017": 0.8,
+       "2018": 0.4,
+       "2019": 1.0,
+       "2020": 1.0,
+       "2021": 1.0,
+       "2022": 0.0,
+       "2023": 0.0,
+       "2024": 0.0,
+       "2025": 0.0
+      },
+      "log_loss": 0.3369479469101729,
+      "log_loss_constante_0.1": 0.3250829733914482,
+      "p_bh": 0.8051838963220734
+     }
+    }
+   },
+   "treino_minimo_8": {
+    "primeiro_ano_testado": 2016,
+    "sorteios_testados": 10,
+    "esperado_ao_acaso": 0.6,
+    "estrategias": {
+     "quentes": {
+      "acertos_medios": 0.6393650793650794,
+      "ic95_bootstrap": [
+       0.2671428571428572,
+       1.0301587301587303
+      ],
+      "faixa95_acaso": [
+       0.25333333333333335,
+       0.9967683982683982
+      ],
+      "p_bilateral": 0.7956640867182656,
+      "acertos_por_ano": {
+       "2016": 1.429,
+       "2017": 0.429,
+       "2018": 1.222,
+       "2019": 0.1,
+       "2020": 0.0,
+       "2021": 0.0,
+       "2022": 1.714,
+       "2023": 0.5,
+       "2024": 0.0,
+       "2025": 1.0
+      },
+      "p_bh": 0.7956640867182656
+     },
+     "frios": {
+      "acertos_medios": 0.688954255239085,
+      "ic95_bootstrap": [
+       0.421062840925844,
+       0.9554755048872696
+      ],
+      "faixa95_acaso": [
+       0.33227379972968213,
+       0.8959651805882457
+      ],
+      "p_bilateral": 0.5269894602107957,
+      "acertos_por_ano": {
+       "2016": 0.571,
+       "2017": 0.632,
+       "2018": 0.706,
+       "2019": 0.8,
+       "2020": 0.0,
+       "2021": 0.923,
+       "2022": 0.0,
+       "2023": 1.091,
+       "2024": 0.667,
+       "2025": 1.5
+      },
+      "p_bh": 0.6587368252634946
+     },
+     "atrasados": {
+      "acertos_medios": 0.688954255239085,
+      "ic95_bootstrap": [
+       0.4200613411356445,
+       0.9541190904039201
+      ],
+      "faixa95_acaso": [
+       0.33227379972968213,
+       0.8959651805882457
+      ],
+      "p_bilateral": 0.5269894602107957,
+      "acertos_por_ano": {
+       "2016": 0.571,
+       "2017": 0.632,
+       "2018": 0.706,
+       "2019": 0.8,
+       "2020": 0.0,
+       "2021": 0.923,
+       "2022": 0.0,
+       "2023": 1.091,
+       "2024": 0.667,
+       "2025": 1.5
+      },
+      "p_bh": 0.6587368252634946
+     },
+     "regressao_logistica": {
+      "acertos_medios": 0.3224413976116763,
+      "ic95_bootstrap": [
+       0.10924369747899161,
+       0.5685714285714285
+      ],
+      "faixa95_acaso": [
+       0.24441941958969826,
+       1.0145476814207466
+      ],
+      "p_bilateral": 0.14507709845803085,
+      "acertos_por_ano": {
+       "2016": 0.286,
+       "2017": 0.421,
+       "2018": 0.118,
+       "2019": 0.4,
+       "2020": 1.0,
+       "2021": 0.0,
+       "2022": 0.0,
+       "2023": 1.0,
+       "2024": 0.0,
+       "2025": 0.0
+      },
+      "log_loss": 0.3391912766650074,
+      "log_loss_constante_0.1": 0.3250829733914482,
+      "p_bh": 0.6587368252634946
+     },
+     "random_forest": {
+      "acertos_medios": 0.4390476190476191,
+      "ic95_bootstrap": [
+       0.1780952380952381,
+       0.7190476190476189
+      ],
+      "faixa95_acaso": [
+       0.22857142857142856,
+       1.0331501831501833
+      ],
+      "p_bilateral": 0.4507909841803164,
+      "acertos_por_ano": {
+       "2016": 0.19,
+       "2017": 0.8,
+       "2018": 0.4,
+       "2019": 1.0,
+       "2020": 1.0,
+       "2021": 1.0,
+       "2022": 0.0,
+       "2023": 0.0,
+       "2024": 0.0,
+       "2025": 0.0
+      },
+      "log_loss": 0.3442938559614837,
+      "log_loss_constante_0.1": 0.3250829733914482,
+      "p_bh": 0.6587368252634946
+     }
+    }
+   }
+  }
+ },
+ "sensibilidade_sem_2008": {
+  "n_sorteios": 17,
+  "anos": [
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "dezenas": [
+   {
+    "dezena": 1,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2014,
+     2024
+    ],
+    "ultimo_ano": 2024,
+    "sorteios_desde_a_ultima": 1,
+    "intervalos": [
+     10
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 2,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2010,
+     2015
+    ],
+    "ultimo_ano": 2015,
+    "sorteios_desde_a_ultima": 10,
+    "intervalos": [
+     5
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 3,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2011,
+     2017,
+     2019
+    ],
+    "ultimo_ano": 2019,
+    "sorteios_desde_a_ultima": 6,
+    "intervalos": [
+     6,
+     2
+    ],
+    "p_individual_superior": 0.23820281124979886,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.024691358024691357,
+     "prob_no_sorteio_aprox": 0.14814814814814814,
+     "ic95_no_sorteio_aprox": [
+      0.04085953729955649,
+      0.32092412555844824
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7183570081788551
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.059462546617049084,
+      0.17826793219896878
+     ],
+     "prob_posterior_acima_do_uniforme": 0.612437790858183
+    }
+   },
+   {
+    "dezena": 4,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2011,
+     2022
+    ],
+    "ultimo_ano": 2022,
+    "sorteios_desde_a_ultima": 3,
+    "intervalos": [
+     11
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 5,
+    "freq": 4,
+    "categoria": "4 ou mais",
+    "anos": [
+     2014,
+     2016,
+     2018,
+     2022
+    ],
+    "ultimo_ano": 2022,
+    "sorteios_desde_a_ultima": 3,
+    "intervalos": [
+     2,
+     2,
+     4
+    ],
+    "p_individual_superior": 0.08264062255606396,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.030864197530864196,
+     "prob_no_sorteio_aprox": 0.18518518518518517,
+     "ic95_no_sorteio_aprox": [
+      0.06095497776518427,
+      0.37432993391715785
+     ],
+     "prob_posterior_acima_do_uniforme": 0.8670201628135428
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.019943019943019943,
+     "prob_no_sorteio_aprox": 0.11965811965811965,
+     "ic95_no_sorteio_aprox": [
+      0.06576329376080023,
+      0.1890218008784183
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7156183347116495
+    }
+   },
+   {
+    "dezena": 6,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2017
+    ],
+    "ultimo_ano": 2017,
+    "sorteios_desde_a_ultima": 8,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 7,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.006172839506172839,
+     "prob_no_sorteio_aprox": 0.037037037037037035,
+     "ic95_no_sorteio_aprox": [
+      0.0009434466123766363,
+      0.13591080848185383
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06680709116309924
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014245014245014245,
+     "prob_no_sorteio_aprox": 0.08547008547008547,
+     "ic95_no_sorteio_aprox": [
+      0.04116849898663473,
+      0.14538975436708063
+     ],
+     "prob_posterior_acima_do_uniforme": 0.26902451144500233
+    }
+   },
+   {
+    "dezena": 8,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.006172839506172839,
+     "prob_no_sorteio_aprox": 0.037037037037037035,
+     "ic95_no_sorteio_aprox": [
+      0.0009434466123766363,
+      0.13591080848185383
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06680709116309924
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014245014245014245,
+     "prob_no_sorteio_aprox": 0.08547008547008547,
+     "ic95_no_sorteio_aprox": [
+      0.04116849898663473,
+      0.14538975436708063
+     ],
+     "prob_posterior_acima_do_uniforme": 0.26902451144500233
+    }
+   },
+   {
+    "dezena": 9,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2025
+    ],
+    "ultimo_ano": 2025,
+    "sorteios_desde_a_ultima": 0,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 10,
+    "freq": 5,
+    "categoria": "4 ou mais",
+    "anos": [
+     2009,
+     2010,
+     2017,
+     2018,
+     2022
+    ],
+    "ultimo_ano": 2022,
+    "sorteios_desde_a_ultima": 3,
+    "intervalos": [
+     1,
+     7,
+     1,
+     4
+    ],
+    "p_individual_superior": 0.022144215841833716,
+    "p_individual_bh": 0.6643264752550114,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.037037037037037035,
+     "prob_no_sorteio_aprox": 0.2222222222222222,
+     "ic95_no_sorteio_aprox": [
+      0.08278243991920972,
+      0.4259002049177282
+     ],
+     "prob_posterior_acima_do_uniforme": 0.9461391976530206
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.021367521367521368,
+     "prob_no_sorteio_aprox": 0.1282051282051282,
+     "ic95_no_sorteio_aprox": [
+      0.07214745352953258,
+      0.1996913365671513
+     ],
+     "prob_posterior_acima_do_uniforme": 0.8015604826186531
+    }
+   },
+   {
+    "dezena": 11,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2014,
+     2016
+    ],
+    "ultimo_ano": 2016,
+    "sorteios_desde_a_ultima": 9,
+    "intervalos": [
+     2
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 12,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2018,
+     2021
+    ],
+    "ultimo_ano": 2021,
+    "sorteios_desde_a_ultima": 4,
+    "intervalos": [
+     3
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 13,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2025
+    ],
+    "ultimo_ano": 2025,
+    "sorteios_desde_a_ultima": 0,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 14,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2012
+    ],
+    "ultimo_ano": 2012,
+    "sorteios_desde_a_ultima": 13,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 15,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2021
+    ],
+    "ultimo_ano": 2021,
+    "sorteios_desde_a_ultima": 4,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 16,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2014
+    ],
+    "ultimo_ano": 2014,
+    "sorteios_desde_a_ultima": 11,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 17,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2017,
+     2020,
+     2024
+    ],
+    "ultimo_ano": 2024,
+    "sorteios_desde_a_ultima": 1,
+    "intervalos": [
+     3,
+     4
+    ],
+    "p_individual_superior": 0.23820281124979886,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.024691358024691357,
+     "prob_no_sorteio_aprox": 0.14814814814814814,
+     "ic95_no_sorteio_aprox": [
+      0.04085953729955649,
+      0.32092412555844824
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7183570081788551
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.059462546617049084,
+      0.17826793219896878
+     ],
+     "prob_posterior_acima_do_uniforme": 0.612437790858183
+    }
+   },
+   {
+    "dezena": 18,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2015,
+     2018
+    ],
+    "ultimo_ano": 2018,
+    "sorteios_desde_a_ultima": 7,
+    "intervalos": [
+     3
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 19,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2024
+    ],
+    "ultimo_ano": 2024,
+    "sorteios_desde_a_ultima": 1,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 20,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2013,
+     2014,
+     2020
+    ],
+    "ultimo_ano": 2020,
+    "sorteios_desde_a_ultima": 5,
+    "intervalos": [
+     1,
+     6
+    ],
+    "p_individual_superior": 0.23820281124979886,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.024691358024691357,
+     "prob_no_sorteio_aprox": 0.14814814814814814,
+     "ic95_no_sorteio_aprox": [
+      0.04085953729955649,
+      0.32092412555844824
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7183570081788551
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.059462546617049084,
+      0.17826793219896878
+     ],
+     "prob_posterior_acima_do_uniforme": 0.612437790858183
+    }
+   },
+   {
+    "dezena": 21,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2023,
+     2025
+    ],
+    "ultimo_ano": 2025,
+    "sorteios_desde_a_ultima": 0,
+    "intervalos": [
+     2
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 22,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2016,
+     2020
+    ],
+    "ultimo_ano": 2020,
+    "sorteios_desde_a_ultima": 5,
+    "intervalos": [
+     4
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 23,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2021
+    ],
+    "ultimo_ano": 2021,
+    "sorteios_desde_a_ultima": 4,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 24,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2016,
+     2023
+    ],
+    "ultimo_ano": 2023,
+    "sorteios_desde_a_ultima": 2,
+    "intervalos": [
+     7
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 25,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2018
+    ],
+    "ultimo_ano": 2018,
+    "sorteios_desde_a_ultima": 7,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 26,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.006172839506172839,
+     "prob_no_sorteio_aprox": 0.037037037037037035,
+     "ic95_no_sorteio_aprox": [
+      0.0009434466123766363,
+      0.13591080848185383
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06680709116309924
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014245014245014245,
+     "prob_no_sorteio_aprox": 0.08547008547008547,
+     "ic95_no_sorteio_aprox": [
+      0.04116849898663473,
+      0.14538975436708063
+     ],
+     "prob_posterior_acima_do_uniforme": 0.26902451144500233
+    }
+   },
+   {
+    "dezena": 27,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2009
+    ],
+    "ultimo_ano": 2009,
+    "sorteios_desde_a_ultima": 16,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 28,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.006172839506172839,
+     "prob_no_sorteio_aprox": 0.037037037037037035,
+     "ic95_no_sorteio_aprox": [
+      0.0009434466123766363,
+      0.13591080848185383
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06680709116309924
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014245014245014245,
+     "prob_no_sorteio_aprox": 0.08547008547008547,
+     "ic95_no_sorteio_aprox": [
+      0.04116849898663473,
+      0.14538975436708063
+     ],
+     "prob_posterior_acima_do_uniforme": 0.26902451144500233
+    }
+   },
+   {
+    "dezena": 29,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2011,
+     2024
+    ],
+    "ultimo_ano": 2024,
+    "sorteios_desde_a_ultima": 1,
+    "intervalos": [
+     13
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 30,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2013
+    ],
+    "ultimo_ano": 2013,
+    "sorteios_desde_a_ultima": 12,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 31,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2015
+    ],
+    "ultimo_ano": 2015,
+    "sorteios_desde_a_ultima": 10,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 32,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2012,
+     2021,
+     2025
+    ],
+    "ultimo_ano": 2025,
+    "sorteios_desde_a_ultima": 0,
+    "intervalos": [
+     9,
+     4
+    ],
+    "p_individual_superior": 0.23820281124979886,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.024691358024691357,
+     "prob_no_sorteio_aprox": 0.14814814814814814,
+     "ic95_no_sorteio_aprox": [
+      0.04085953729955649,
+      0.32092412555844824
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7183570081788551
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.059462546617049084,
+      0.17826793219896878
+     ],
+     "prob_posterior_acima_do_uniforme": 0.612437790858183
+    }
+   },
+   {
+    "dezena": 33,
+    "freq": 5,
+    "categoria": "4 ou mais",
+    "anos": [
+     2012,
+     2018,
+     2021,
+     2023,
+     2025
+    ],
+    "ultimo_ano": 2025,
+    "sorteios_desde_a_ultima": 0,
+    "intervalos": [
+     6,
+     3,
+     2,
+     2
+    ],
+    "p_individual_superior": 0.022144215841833716,
+    "p_individual_bh": 0.6643264752550114,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.037037037037037035,
+     "prob_no_sorteio_aprox": 0.2222222222222222,
+     "ic95_no_sorteio_aprox": [
+      0.08278243991920972,
+      0.4259002049177282
+     ],
+     "prob_posterior_acima_do_uniforme": 0.9461391976530206
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.021367521367521368,
+     "prob_no_sorteio_aprox": 0.1282051282051282,
+     "ic95_no_sorteio_aprox": [
+      0.07214745352953258,
+      0.1996913365671513
+     ],
+     "prob_posterior_acima_do_uniforme": 0.8015604826186531
+    }
+   },
+   {
+    "dezena": 34,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2010,
+     2017,
+     2022
+    ],
+    "ultimo_ano": 2022,
+    "sorteios_desde_a_ultima": 3,
+    "intervalos": [
+     7,
+     5
+    ],
+    "p_individual_superior": 0.23820281124979886,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.024691358024691357,
+     "prob_no_sorteio_aprox": 0.14814814814814814,
+     "ic95_no_sorteio_aprox": [
+      0.04085953729955649,
+      0.32092412555844824
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7183570081788551
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.059462546617049084,
+      0.17826793219896878
+     ],
+     "prob_posterior_acima_do_uniforme": 0.612437790858183
+    }
+   },
+   {
+    "dezena": 35,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2019,
+     2020
+    ],
+    "ultimo_ano": 2020,
+    "sorteios_desde_a_ultima": 5,
+    "intervalos": [
+     1
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 36,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2011,
+     2012,
+     2013
+    ],
+    "ultimo_ano": 2013,
+    "sorteios_desde_a_ultima": 12,
+    "intervalos": [
+     1,
+     1
+    ],
+    "p_individual_superior": 0.23820281124979886,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.024691358024691357,
+     "prob_no_sorteio_aprox": 0.14814814814814814,
+     "ic95_no_sorteio_aprox": [
+      0.04085953729955649,
+      0.32092412555844824
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7183570081788551
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.059462546617049084,
+      0.17826793219896878
+     ],
+     "prob_posterior_acima_do_uniforme": 0.612437790858183
+    }
+   },
+   {
+    "dezena": 37,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2010,
+     2017
+    ],
+    "ultimo_ano": 2017,
+    "sorteios_desde_a_ultima": 8,
+    "intervalos": [
+     7
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 38,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2013,
+     2019
+    ],
+    "ultimo_ano": 2019,
+    "sorteios_desde_a_ultima": 6,
+    "intervalos": [
+     6
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 39,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.006172839506172839,
+     "prob_no_sorteio_aprox": 0.037037037037037035,
+     "ic95_no_sorteio_aprox": [
+      0.0009434466123766363,
+      0.13591080848185383
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06680709116309924
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014245014245014245,
+     "prob_no_sorteio_aprox": 0.08547008547008547,
+     "ic95_no_sorteio_aprox": [
+      0.04116849898663473,
+      0.14538975436708063
+     ],
+     "prob_posterior_acima_do_uniforme": 0.26902451144500233
+    }
+   },
+   {
+    "dezena": 40,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2009,
+     2019
+    ],
+    "ultimo_ano": 2019,
+    "sorteios_desde_a_ultima": 6,
+    "intervalos": [
+     10
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 41,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2012,
+     2020,
+     2023
+    ],
+    "ultimo_ano": 2023,
+    "sorteios_desde_a_ultima": 2,
+    "intervalos": [
+     8,
+     3
+    ],
+    "p_individual_superior": 0.23820281124979886,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.024691358024691357,
+     "prob_no_sorteio_aprox": 0.14814814814814814,
+     "ic95_no_sorteio_aprox": [
+      0.04085953729955649,
+      0.32092412555844824
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7183570081788551
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.059462546617049084,
+      0.17826793219896878
+     ],
+     "prob_posterior_acima_do_uniforme": 0.612437790858183
+    }
+   },
+   {
+    "dezena": 42,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2015,
+     2020
+    ],
+    "ultimo_ano": 2020,
+    "sorteios_desde_a_ultima": 5,
+    "intervalos": [
+     5
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 43,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2010
+    ],
+    "ultimo_ano": 2010,
+    "sorteios_desde_a_ultima": 15,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 44,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.006172839506172839,
+     "prob_no_sorteio_aprox": 0.037037037037037035,
+     "ic95_no_sorteio_aprox": [
+      0.0009434466123766363,
+      0.13591080848185383
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06680709116309924
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014245014245014245,
+     "prob_no_sorteio_aprox": 0.08547008547008547,
+     "ic95_no_sorteio_aprox": [
+      0.04116849898663473,
+      0.14538975436708063
+     ],
+     "prob_posterior_acima_do_uniforme": 0.26902451144500233
+    }
+   },
+   {
+    "dezena": 45,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2011
+    ],
+    "ultimo_ano": 2011,
+    "sorteios_desde_a_ultima": 14,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 46,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2009,
+     2021
+    ],
+    "ultimo_ano": 2021,
+    "sorteios_desde_a_ultima": 4,
+    "intervalos": [
+     12
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 47,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2013
+    ],
+    "ultimo_ano": 2013,
+    "sorteios_desde_a_ultima": 12,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 48,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2023
+    ],
+    "ultimo_ano": 2023,
+    "sorteios_desde_a_ultima": 2,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 49,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2009
+    ],
+    "ultimo_ano": 2009,
+    "sorteios_desde_a_ultima": 16,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 50,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2010,
+     2024
+    ],
+    "ultimo_ano": 2024,
+    "sorteios_desde_a_ultima": 1,
+    "intervalos": [
+     14
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 51,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2015,
+     2016
+    ],
+    "ultimo_ano": 2016,
+    "sorteios_desde_a_ultima": 9,
+    "intervalos": [
+     1
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 52,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2012
+    ],
+    "ultimo_ano": 2012,
+    "sorteios_desde_a_ultima": 13,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 53,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2013,
+     2016
+    ],
+    "ultimo_ano": 2016,
+    "sorteios_desde_a_ultima": 9,
+    "intervalos": [
+     3
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 54,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.006172839506172839,
+     "prob_no_sorteio_aprox": 0.037037037037037035,
+     "ic95_no_sorteio_aprox": [
+      0.0009434466123766363,
+      0.13591080848185383
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06680709116309924
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014245014245014245,
+     "prob_no_sorteio_aprox": 0.08547008547008547,
+     "ic95_no_sorteio_aprox": [
+      0.04116849898663473,
+      0.14538975436708063
+     ],
+     "prob_posterior_acima_do_uniforme": 0.26902451144500233
+    }
+   },
+   {
+    "dezena": 55,
+    "freq": 1,
+    "categoria": "1 vez",
+    "anos": [
+     2011
+    ],
+    "ultimo_ano": 2011,
+    "sorteios_desde_a_ultima": 14,
+    "intervalos": [],
+    "p_individual_superior": 0.8332281830033343,
+    "p_individual_bh": 0.9614171342346165,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.012345679012345678,
+     "prob_no_sorteio_aprox": 0.07407407407407407,
+     "ic95_no_sorteio_aprox": [
+      0.00904777124037698,
+      0.20471475092852975
+     ],
+     "prob_posterior_acima_do_uniforme": 0.24911118738782764
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.01566951566951567,
+     "prob_no_sorteio_aprox": 0.09401709401709402,
+     "ic95_no_sorteio_aprox": [
+      0.04715204883145219,
+      0.15646540191486472
+     ],
+     "prob_posterior_acima_do_uniforme": 0.3797186872726859
+    }
+   },
+   {
+    "dezena": 56,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2014,
+     2015,
+     2023
+    ],
+    "ultimo_ano": 2023,
+    "sorteios_desde_a_ultima": 2,
+    "intervalos": [
+     1,
+     8
+    ],
+    "p_individual_superior": 0.23820281124979886,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.024691358024691357,
+     "prob_no_sorteio_aprox": 0.14814814814814814,
+     "ic95_no_sorteio_aprox": [
+      0.04085953729955649,
+      0.32092412555844824
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7183570081788551
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.059462546617049084,
+      0.17826793219896878
+     ],
+     "prob_posterior_acima_do_uniforme": 0.612437790858183
+    }
+   },
+   {
+    "dezena": 57,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2019,
+     2024
+    ],
+    "ultimo_ano": 2024,
+    "sorteios_desde_a_ultima": 1,
+    "intervalos": [
+     5
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 58,
+    "freq": 3,
+    "categoria": "3 vezes",
+    "anos": [
+     2009,
+     2019,
+     2022
+    ],
+    "ultimo_ano": 2022,
+    "sorteios_desde_a_ultima": 3,
+    "intervalos": [
+     10,
+     3
+    ],
+    "p_individual_superior": 0.23820281124979886,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.024691358024691357,
+     "prob_no_sorteio_aprox": 0.14814814814814814,
+     "ic95_no_sorteio_aprox": [
+      0.04085953729955649,
+      0.32092412555844824
+     ],
+     "prob_posterior_acima_do_uniforme": 0.7183570081788551
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.059462546617049084,
+      0.17826793219896878
+     ],
+     "prob_posterior_acima_do_uniforme": 0.612437790858183
+    }
+   },
+   {
+    "dezena": 59,
+    "freq": 2,
+    "categoria": "2 vezes",
+    "anos": [
+     2022,
+     2025
+    ],
+    "ultimo_ano": 2025,
+    "sorteios_desde_a_ultima": 0,
+    "intervalos": [
+     3
+    ],
+    "p_individual_superior": 0.5182147508985218,
+    "p_individual_bh": 0.9422086379973122,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.018518518518518517,
+     "prob_no_sorteio_aprox": 0.1111111111111111,
+     "ic95_no_sorteio_aprox": [
+      0.023155755713422915,
+      0.2649095539178279
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4963031822688153
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.017094017094017096,
+     "prob_no_sorteio_aprox": 0.10256410256410257,
+     "ic95_no_sorteio_aprox": [
+      0.05325488671777209,
+      0.1674198192475057
+     ],
+     "prob_posterior_acima_do_uniforme": 0.4975764307194183
+    }
+   },
+   {
+    "dezena": 60,
+    "freq": 0,
+    "categoria": "nunca",
+    "anos": [],
+    "ultimo_ano": null,
+    "sorteios_desde_a_ultima": null,
+    "intervalos": [],
+    "p_individual_superior": 1.0,
+    "p_individual_bh": 1.0,
+    "bayes_alfa1": {
+     "prob_por_bola": 0.006172839506172839,
+     "prob_no_sorteio_aprox": 0.037037037037037035,
+     "ic95_no_sorteio_aprox": [
+      0.0009434466123766363,
+      0.13591080848185383
+     ],
+     "prob_posterior_acima_do_uniforme": 0.06680709116309924
+    },
+    "bayes_alfa10": {
+     "prob_por_bola": 0.014245014245014245,
+     "prob_no_sorteio_aprox": 0.08547008547008547,
+     "ic95_no_sorteio_aprox": [
+      0.04116849898663473,
+      0.14538975436708063
+     ],
+     "prob_posterior_acima_do_uniforme": 0.26902451144500233
+    }
+   }
+  ],
+  "categorias": {
+   "nunca": {
+    "observado": 8,
+    "esperado": 10.01396,
+    "esperado_exato": 10.006309019799938,
+    "faixa95_acaso": [
+     6.0,
+     15.0
+    ],
+    "dezenas": [
+     7,
+     8,
+     26,
+     28,
+     39,
+     44,
+     54,
+     60
+    ]
+   },
+   "1 vez": {
+    "observado": 19,
+    "esperado": 18.89846,
+    "esperado_exato": 18.900805926288765,
+    "faixa95_acaso": [
+     13.0,
+     25.0
+    ],
+    "dezenas": [
+     6,
+     9,
+     13,
+     14,
+     15,
+     16,
+     19,
+     23,
+     25,
+     27,
+     30,
+     31,
+     43,
+     45,
+     47,
+     48,
+     49,
+     52,
+     55
+    ]
+   },
+   "2 vezes": {
+    "observado": 21,
+    "esperado": 16.794305,
+    "esperado_exato": 16.800716378923347,
+    "faixa95_acaso": [
+     10.0,
+     24.0
+    ],
+    "dezenas": [
+     1,
+     2,
+     4,
+     11,
+     12,
+     18,
+     21,
+     22,
+     24,
+     29,
+     35,
+     37,
+     38,
+     40,
+     42,
+     46,
+     50,
+     51,
+     53,
+     57,
+     59
+    ]
+   },
+   "3 vezes": {
+    "observado": 9,
+    "esperado": 9.33077,
+    "esperado_exato": 9.333731321624084,
+    "faixa95_acaso": [
+     5.0,
+     14.0
+    ],
+    "dezenas": [
+     3,
+     17,
+     20,
+     32,
+     34,
+     36,
+     41,
+     56,
+     58
+    ]
+   },
+   "4 ou mais": {
+    "observado": 3,
+    "esperado": 4.962505,
+    "esperado_exato": 4.958437353363838,
+    "faixa95_acaso": [
+     2.0,
+     8.0
+    ],
+    "dezenas": [
+     5,
+     10,
+     33
+    ]
+   }
+  },
+  "testes": {
+   "qui2_uniformidade": {
+    "observado": 45.05882352941177,
+    "esperado": 54.047894117647054,
+    "faixa95_acaso": [
+     36.82352941176471,
+     74.47058823529412
+    ],
+    "cauda": "superior",
+    "p": 0.8433557832210838,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "frequencia_maxima": {
+    "observado": 5.0,
+    "esperado": 5.079945,
+    "faixa95_acaso": [
+     4.0,
+     7.0
+    ],
+    "cauda": "superior",
+    "p": 0.7761911190444047,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "nunca_sorteados": {
+    "observado": 8.0,
+    "esperado": 10.01396,
+    "faixa95_acaso": [
+     6.0,
+     15.0
+    ],
+    "cauda": "bilateral",
+    "p": 0.513077434612827,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "repeticoes_ano_seguinte": {
+    "observado": 8.0,
+    "esperado": 9.61175,
+    "faixa95_acaso": [
+     4.0,
+     15.0
+    ],
+    "cauda": "bilateral",
+    "p": 0.7186464067679662,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "pares_de_numeros_vizinhos": {
+    "observado": 8.0,
+    "esperado": 8.496685,
+    "faixa95_acaso": [
+     4.0,
+     14.0
+    ],
+    "cauda": "bilateral",
+    "p": 1.0,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "total_de_pares_(even)": {
+    "observado": 51.0,
+    "esperado": 51.01025,
+    "faixa95_acaso": [
+     42.0,
+     60.0
+    ],
+    "cauda": "bilateral",
+    "p": 1.0,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "total_baixos_1a30": {
+    "observado": 49.0,
+    "esperado": 50.980975,
+    "faixa95_acaso": [
+     42.0,
+     60.0
+    ],
+    "cauda": "bilateral",
+    "p": 0.7582562087189564,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "qui2_dezenas_1-10..51-60": {
+    "observado": 4.705882352941176,
+    "esperado": 4.5728429411764715,
+    "faixa95_acaso": [
+     0.8235294117647058,
+     11.647058823529413
+    ],
+    "cauda": "superior",
+    "p": 0.4100829495852521,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "soma_media": {
+    "observado": 176.2941176470588,
+    "esperado": 183.03744411764708,
+    "faixa95_acaso": [
+     163.7058823529412,
+     202.2941176470588
+    ],
+    "cauda": "bilateral",
+    "p": 0.49647751761241193,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "amplitude_media": {
+    "observado": 44.0,
+    "esperado": 43.57781147058824,
+    "faixa95_acaso": [
+     39.11764705882353,
+     47.76470588235294
+    ],
+    "cauda": "bilateral",
+    "p": 0.8776856115719421,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "dupla_mais_frequente": {
+    "observado": 3.0,
+    "esperado": 2.49127,
+    "faixa95_acaso": [
+     2.0,
+     3.0
+    ],
+    "cauda": "superior",
+    "p": 0.4713326433367833,
+    "metodo": "Monte Carlo",
+    "p_bh": 1.0
+   },
+   "tendencia_da_soma_por_ano": {
+    "observado": -1.1225490196078431,
+    "esperado": -0.002184276960784265,
+    "faixa95_acaso": [
+     -3.9558823529411757,
+     3.9313725490196076
+    ],
+    "cauda": "bilateral",
+    "p": 0.5959770201148994,
+    "metodo": "permutação dos anos",
+    "p_bh": 1.0
+   },
+   "spearman_soma_x_ano": {
+    "observado": -0.23284313725490197,
+    "esperado": -0.0004242769607843137,
+    "faixa95_acaso": [
+     -0.4852941176470588,
+     0.48284313725490197
+    ],
+    "cauda": "bilateral",
+    "p": 0.36899815500922495,
+    "metodo": "permutação dos anos",
+    "p_bh": 1.0
+   },
+   "autocorrelacao_lag1_da_soma": {
+    "observado": -0.08112029422745635,
+    "esperado": -0.05886229087597635,
+    "faixa95_acaso": [
+     -0.48109473485156096,
+     0.3851415466553895
+    ],
+    "cauda": "bilateral",
+    "p": 0.9369353153234233,
+    "metodo": "permutação dos anos",
+    "p_bh": 1.0
+   },
+   "sequencias_(runs)_da_soma": {
+    "observado": 10.0,
+    "esperado": 9.46532,
+    "faixa95_acaso": [
+     6.0,
+     13.0
+    ],
+    "cauda": "bilateral",
+    "p": 0.9981150094249529,
+    "metodo": "permutação dos anos",
+    "p_bh": 1.0
+   },
+   "intervalo_medio_entre_aparicoes": {
+    "observado": 4.86,
+    "esperado": 4.8352331,
+    "faixa95_acaso": [
+     4.12,
+     5.48
+    ],
+    "cauda": "bilateral",
+    "p": 0.9923150384248078,
+    "metodo": "permutação dos anos",
+    "p_bh": 1.0
+   },
+   "correlacao_freq_1a_x_2a_metade": {
+    "observado": -0.0794007998802431,
+    "esperado": -0.08777886695234871,
+    "faixa95_acaso": [
+     -0.2593805842035477,
+     0.07901160346412567
+    ],
+    "cauda": "bilateral",
+    "p": 0.9931150344248278,
+    "metodo": "permutação dos anos",
+    "p_bh": 1.0
+   }
+  },
+  "repeticoes_por_defasagem": {
+   "1": {
+    "observado": 8.0,
+    "esperado": 8.707845,
+    "faixa95_acaso": [
+     4.0,
+     14.0
+    ],
+    "cauda": "bilateral",
+    "p": 0.9655851720741396,
+    "metodo": "permutação dos anos"
+   },
+   "2": {
+    "observado": 8.0,
+    "esperado": 8.165455,
+    "faixa95_acaso": [
+     4.0,
+     13.0
+    ],
+    "cauda": "bilateral",
+    "p": 1.0,
+    "metodo": "permutação dos anos"
+   },
+   "3": {
+    "observado": 8.0,
+    "esperado": 7.614825,
+    "faixa95_acaso": [
+     3.0,
+     13.0
+    ],
+    "cauda": "bilateral",
+    "p": 1.0,
+    "metodo": "permutação dos anos"
+   },
+   "4": {
+    "observado": 7.0,
+    "esperado": 7.078205,
+    "faixa95_acaso": [
+     3.0,
+     12.0
+    ],
+    "cauda": "bilateral",
+    "p": 1.0,
+    "metodo": "permutação dos anos"
+   },
+   "5": {
+    "observado": 6.0,
+    "esperado": 6.52975,
+    "faixa95_acaso": [
+     2.0,
+     11.0
+    ],
+    "cauda": "bilateral",
+    "p": 1.0,
+    "metodo": "permutação dos anos"
+   }
+  },
+  "duplas_mais_frequentes": [
+   {
+    "dupla": [
+     10,
+     34
+    ],
+    "vezes": 3
+   },
+   {
+    "dupla": [
+     32,
+     33
+    ],
+    "vezes": 3
+   }
+  ],
+  "repeticoes_entre_anos": {
+   "2009-2010": [
+    10
+   ],
+   "2010-2011": [],
+   "2011-2012": [
+    36
+   ],
+   "2012-2013": [
+    36
+   ],
+   "2013-2014": [
+    20
+   ],
+   "2014-2015": [
+    56
+   ],
+   "2015-2016": [
+    51
+   ],
+   "2016-2017": [],
+   "2017-2018": [
+    10
+   ],
+   "2018-2019": [],
+   "2019-2020": [
+    35
+   ],
+   "2020-2021": [],
+   "2021-2022": [],
+   "2022-2023": [],
+   "2023-2024": [],
+   "2024-2025": []
+  },
+  "por_ano": [
+   {
+    "ano": 2009,
+    "soma": 230,
+    "pares": 4,
+    "baixos": 2,
+    "amplitude": 48
+   },
+   {
+    "ano": 2010,
+    "soma": 176,
+    "pares": 4,
+    "baixos": 2,
+    "amplitude": 48
+   },
+   {
+    "ano": 2011,
+    "soma": 172,
+    "pares": 2,
+    "baixos": 3,
+    "amplitude": 52
+   },
+   {
+    "ano": 2012,
+    "soma": 208,
+    "pares": 4,
+    "baixos": 1,
+    "amplitude": 38
+   },
+   {
+    "ano": 2013,
+    "soma": 224,
+    "pares": 4,
+    "baixos": 2,
+    "amplitude": 33
+   },
+   {
+    "ano": 2014,
+    "soma": 109,
+    "pares": 3,
+    "baixos": 5,
+    "amplitude": 55
+   },
+   {
+    "ano": 2015,
+    "soma": 200,
+    "pares": 4,
+    "baixos": 2,
+    "amplitude": 54
+   },
+   {
+    "ano": 2016,
+    "soma": 166,
+    "pares": 2,
+    "baixos": 4,
+    "amplitude": 48
+   },
+   {
+    "ano": 2017,
+    "soma": 107,
+    "pares": 3,
+    "baixos": 4,
+    "amplitude": 34
+   },
+   {
+    "ano": 2018,
+    "soma": 103,
+    "pares": 3,
+    "baixos": 5,
+    "amplitude": 28
+   },
+   {
+    "ano": 2019,
+    "soma": 231,
+    "pares": 3,
+    "baixos": 1,
+    "amplitude": 55
+   },
+   {
+    "ano": 2020,
+    "soma": 177,
+    "pares": 3,
+    "baixos": 3,
+    "amplitude": 25
+   },
+   {
+    "ano": 2021,
+    "soma": 161,
+    "pares": 3,
+    "baixos": 3,
+    "amplitude": 34
+   },
+   {
+    "ano": 2022,
+    "soma": 170,
+    "pares": 4,
+    "baixos": 3,
+    "amplitude": 55
+   },
+   {
+    "ano": 2023,
+    "soma": 223,
+    "pares": 3,
+    "baixos": 2,
+    "amplitude": 35
+   },
+   {
+    "ano": 2024,
+    "soma": 173,
+    "pares": 1,
+    "baixos": 4,
+    "amplitude": 56
+   },
+   {
+    "ano": 2025,
+    "soma": 167,
+    "pares": 1,
+    "baixos": 3,
+    "amplitude": 50
+   }
+  ],
+  "bayes": {
+   "priori": "Dirichlet simétrica, alfa=1 (principal) e alfa=10 (cética)",
+   "aproximacao": "multinomial de 6n bolas com reposição; o sorteio real é sem reposição, logo prob. no sorteio ~ 6*theta e intervalos levemente largos",
+   "fator_bayes_uniforme_sobre_dirichlet": {
+    "1": 3186149.0050394884,
+    "10": 3.8381010568185383,
+    "100": 1.1281614473085793
+   }
+  },
+  "backtest": {
+   "treino_minimo_3": {
+    "primeiro_ano_testado": 2012,
+    "sorteios_testados": 14,
+    "esperado_ao_acaso": 0.6,
+    "estrategias": {
+     "quentes": {
+      "acertos_medios": 0.5703923166028938,
+      "ic95_bootstrap": [
+       0.2963987746404013,
+       0.8868799662790046
+      ],
+      "faixa95_acaso": [
+       0.3272389759523993,
+       0.9108878699700126
+      ],
+      "p_bilateral": 0.8786224275514489,
+      "acertos_por_ano": {
+       "2012": 0.312,
+       "2013": 1.0,
+       "2014": 0.16,
+       "2015": 0.207,
+       "2016": 0.129,
+       "2017": 0.625,
+       "2018": 1.4,
+       "2019": 0.273,
+       "2020": 0.154,
+       "2021": 0.059,
+       "2022": 2.0,
+       "2023": 0.667,
+       "2024": 0.0,
+       "2025": 1.0
+      },
+      "p_bh": 0.9582608347833044
+     },
+     "frios": {
+      "acertos_medios": 0.6723289984480753,
+      "ic95_bootstrap": [
+       0.5250168435851029,
+       0.8083356688919288
+      ],
+      "faixa95_acaso": [
+       0.4177710488206204,
+       0.7904117354930434
+      ],
+      "p_bilateral": 0.44235115297694044,
+      "acertos_por_ano": {
+       "2012": 0.698,
+       "2013": 0.789,
+       "2014": 0.909,
+       "2015": 0.857,
+       "2016": 0.5,
+       "2017": 0.545,
+       "2018": 0.6,
+       "2019": 0.667,
+       "2020": 0.0,
+       "2021": 0.75,
+       "2022": 0.429,
+       "2023": 0.923,
+       "2024": 0.545,
+       "2025": 1.2
+      },
+      "p_bh": 0.8698492696812731
+     },
+     "atrasados": {
+      "acertos_medios": 0.6723289984480753,
+      "ic95_bootstrap": [
+       0.525877505588775,
+       0.8102078506677213
+      ],
+      "faixa95_acaso": [
+       0.4177710488206204,
+       0.7904117354930434
+      ],
+      "p_bilateral": 0.44235115297694044,
+      "acertos_por_ano": {
+       "2012": 0.698,
+       "2013": 0.789,
+       "2014": 0.909,
+       "2015": 0.857,
+       "2016": 0.5,
+       "2017": 0.545,
+       "2018": 0.6,
+       "2019": 0.667,
+       "2020": 0.0,
+       "2021": 0.75,
+       "2022": 0.429,
+       "2023": 0.923,
+       "2024": 0.545,
+       "2025": 1.2
+      },
+      "p_bh": 0.8698492696812731
+     },
+     "regressao_logistica": {
+      "acertos_medios": 0.6014320382654007,
+      "ic95_bootstrap": [
+       0.35235003092145956,
+       0.8341796048562965
+      ],
+      "faixa95_acaso": [
+       0.3110370899500336,
+       0.9317678587513788
+      ],
+      "p_bilateral": 0.9582608347833044,
+      "acertos_por_ano": {
+       "2012": 0.698,
+       "2013": 0.789,
+       "2014": 0.909,
+       "2015": 0.857,
+       "2016": 1.167,
+       "2017": 0.0,
+       "2018": 1.0,
+       "2019": 1.0,
+       "2020": 1.0,
+       "2021": 0.0,
+       "2022": 0.0,
+       "2023": 1.0,
+       "2024": 0.0,
+       "2025": 0.0
+      },
+      "log_loss": 0.3311187505322326,
+      "log_loss_constante_0.1": 0.32508297339144815,
+      "p_bh": 0.9582608347833044
+     },
+     "random_forest": {
+      "acertos_medios": 0.5031674152914755,
+      "ic95_bootstrap": [
+       0.28490259740259744,
+       0.7185333463528952
+      ],
+      "faixa95_acaso": [
+       0.33775369836929986,
+       0.9034151938287275
+      ],
+      "p_bilateral": 0.5219095618087638,
+      "acertos_por_ano": {
+       "2012": 0.625,
+       "2013": 0.789,
+       "2014": 0.909,
+       "2015": 0.857,
+       "2016": 0.5,
+       "2017": 0.364,
+       "2018": 0.0,
+       "2019": 0.0,
+       "2020": 0.0,
+       "2021": 1.0,
+       "2022": 0.0,
+       "2023": 1.0,
+       "2024": 0.0,
+       "2025": 1.0
+      },
+      "log_loss": 0.3350270532248829,
+      "log_loss_constante_0.1": 0.32508297339144815,
+      "p_bh": 0.8698492696812731
+     }
+    }
+   },
+   "treino_minimo_5": {
+    "primeiro_ano_testado": 2014,
+    "sorteios_testados": 12,
+    "esperado_ao_acaso": 0.6,
+    "estrategias": {
+     "quentes": {
+      "acertos_medios": 0.556082702703376,
+      "ic95_bootstrap": [
+       0.25211132870520137,
+       0.9199466308474418
+      ],
+      "faixa95_acaso": [
+       0.2947034179591883,
+       0.9488060915768112
+      ],
+      "p_bilateral": 0.8320233595328094,
+      "acertos_por_ano": {
+       "2014": 0.16,
+       "2015": 0.207,
+       "2016": 0.129,
+       "2017": 0.625,
+       "2018": 1.4,
+       "2019": 0.273,
+       "2020": 0.154,
+       "2021": 0.059,
+       "2022": 2.0,
+       "2023": 0.667,
+       "2024": 0.0,
+       "2025": 1.0
+      },
+      "p_bh": 0.9472610547789044
+     },
+     "frios": {
+      "acertos_medios": 0.6604548229548229,
+      "ic95_bootstrap": [
+       0.4922438672438673,
+       0.8201819361194361
+      ],
+      "faixa95_acaso": [
+       0.3934214917027417,
+       0.8221012841325342
+      ],
+      "p_bilateral": 0.5728685426291474,
+      "acertos_por_ano": {
+       "2014": 0.909,
+       "2015": 0.857,
+       "2016": 0.5,
+       "2017": 0.545,
+       "2018": 0.6,
+       "2019": 0.667,
+       "2020": 0.0,
+       "2021": 0.75,
+       "2022": 0.429,
+       "2023": 0.923,
+       "2024": 0.545,
+       "2025": 1.2
+      },
+      "p_bh": 0.9472610547789044
+     },
+     "atrasados": {
+      "acertos_medios": 0.6604548229548229,
+      "ic95_bootstrap": [
+       0.49229752886002875,
+       0.8207076257076256
+      ],
+      "faixa95_acaso": [
+       0.3934214917027417,
+       0.8221012841325342
+      ],
+      "p_bilateral": 0.5728685426291474,
+      "acertos_por_ano": {
+       "2014": 0.909,
+       "2015": 0.857,
+       "2016": 0.5,
+       "2017": 0.545,
+       "2018": 0.6,
+       "2019": 0.667,
+       "2020": 0.0,
+       "2021": 0.75,
+       "2022": 0.429,
+       "2023": 0.923,
+       "2024": 0.545,
+       "2025": 1.2
+      },
+      "p_bh": 0.9472610547789044
+     },
+     "regressao_logistica": {
+      "acertos_medios": 0.5777417027417028,
+      "ic95_bootstrap": [
+       0.30952380952380953,
+       0.8459595959595959
+      ],
+      "faixa95_acaso": [
+       0.27011183261183264,
+       0.9795319264069268
+      ],
+      "p_bilateral": 0.9472610547789044,
+      "acertos_por_ano": {
+       "2014": 0.909,
+       "2015": 0.857,
+       "2016": 1.167,
+       "2017": 0.0,
+       "2018": 1.0,
+       "2019": 1.0,
+       "2020": 1.0,
+       "2021": 0.0,
+       "2022": 0.0,
+       "2023": 1.0,
+       "2024": 0.0,
+       "2025": 0.0
+      },
+      "log_loss": 0.33237006243281914,
+      "log_loss_constante_0.1": 0.3250829733914482,
+      "p_bh": 0.9472610547789044
+     },
+     "random_forest": {
+      "acertos_medios": 0.4691558441558441,
+      "ic95_bootstrap": [
+       0.22673160173160176,
+       0.7186147186147186
+      ],
+      "faixa95_acaso": [
+       0.295995670995671,
+       0.9578517316017318
+      ],
+      "p_bilateral": 0.45967080658386833,
+      "acertos_por_ano": {
+       "2014": 0.909,
+       "2015": 0.857,
+       "2016": 0.5,
+       "2017": 0.364,
+       "2018": 0.0,
+       "2019": 0.0,
+       "2020": 0.0,
+       "2021": 1.0,
+       "2022": 0.0,
+       "2023": 1.0,
+       "2024": 0.0,
+       "2025": 1.0
+      },
+      "log_loss": 0.33717912448196513,
+      "log_loss_constante_0.1": 0.3250829733914482,
+      "p_bh": 0.9472610547789044
+     }
+    }
+   },
+   "treino_minimo_8": {
+    "primeiro_ano_testado": 2017,
+    "sorteios_testados": 9,
+    "esperado_ao_acaso": 0.6,
+    "estrategias": {
+     "quentes": {
+      "acertos_medios": 0.6863404025168731,
+      "ic95_bootstrap": [
+       0.2999108734402852,
+       1.1265993265993266
+      ],
+      "faixa95_acaso": [
+       0.24565412800706918,
+       1.0116918892654188
+      ],
+      "p_bilateral": 0.6364672706545869,
+      "acertos_por_ano": {
+       "2017": 0.625,
+       "2018": 1.4,
+       "2019": 0.273,
+       "2020": 0.154,
+       "2021": 0.059,
+       "2022": 2.0,
+       "2023": 0.667,
+       "2024": 0.0,
+       "2025": 1.0
+      },
+      "p_bh": 0.8127437451250975
+     },
+     "frios": {
+      "acertos_medios": 0.6288026788026788,
+      "ic95_bootstrap": [
+       0.42303992303992305,
+       0.8282711732711734
+      ],
+      "faixa95_acaso": [
+       0.3404835904835905,
+       0.8794864163614164
+      ],
+      "p_bilateral": 0.8127437451250975,
+      "acertos_por_ano": {
+       "2017": 0.545,
+       "2018": 0.6,
+       "2019": 0.667,
+       "2020": 0.0,
+       "2021": 0.75,
+       "2022": 0.429,
+       "2023": 0.923,
+       "2024": 0.545,
+       "2025": 1.2
+      },
+      "p_bh": 0.8127437451250975
+     },
+     "atrasados": {
+      "acertos_medios": 0.6288026788026788,
+      "ic95_bootstrap": [
+       0.423039923039923,
+       0.8324009324009324
+      ],
+      "faixa95_acaso": [
+       0.3404835904835905,
+       0.8794864163614164
+      ],
+      "p_bilateral": 0.8127437451250975,
+      "acertos_por_ano": {
+       "2017": 0.545,
+       "2018": 0.6,
+       "2019": 0.667,
+       "2020": 0.0,
+       "2021": 0.75,
+       "2022": 0.429,
+       "2023": 0.923,
+       "2024": 0.545,
+       "2025": 1.2
+      },
+      "p_bh": 0.8127437451250975
+     },
+     "regressao_logistica": {
+      "acertos_medios": 0.4444444444444444,
+      "ic95_bootstrap": [
+       0.1111111111111111,
+       0.7777777777777778
+      ],
+      "faixa95_acaso": [
+       0.2222222222222222,
+       1.1111111111111112
+      ],
+      "p_bilateral": 0.6681866362672747,
+      "acertos_por_ano": {
+       "2017": 0.0,
+       "2018": 1.0,
+       "2019": 1.0,
+       "2020": 1.0,
+       "2021": 0.0,
+       "2022": 0.0,
+       "2023": 1.0,
+       "2024": 0.0,
+       "2025": 0.0
+      },
+      "log_loss": 0.3344153386882057,
+      "log_loss_constante_0.1": 0.3250829733914482,
+      "p_bh": 0.8127437451250975
+     },
+     "random_forest": {
+      "acertos_medios": 0.37373737373737376,
+      "ic95_bootstrap": [
+       0.1111111111111111,
+       0.6666666666666666
+      ],
+      "faixa95_acaso": [
+       0.20707070707070707,
+       1.0626262626262626
+      ],
+      "p_bilateral": 0.3135137297254055,
+      "acertos_por_ano": {
+       "2017": 0.364,
+       "2018": 0.0,
+       "2019": 0.0,
+       "2020": 0.0,
+       "2021": 1.0,
+       "2022": 0.0,
+       "2023": 1.0,
+       "2024": 0.0,
+       "2025": 1.0
+      },
+      "log_loss": 0.33996083787843906,
+      "log_loss_constante_0.1": 0.3250829733914482,
+      "p_bh": 0.8127437451250975
+     }
+    }
+   }
+  }
+ },
+ "poder_18": {
+  "alfa": 0.05,
+  "critico_dezena_pre_escolhida": 5,
+  "critico_corrigido_60": 8,
+  "prob_minima_poder80_pre_escolhida": 0.3460000000000002,
+  "prob_minima_poder80_corrigida": 0.5160000000000003,
+  "curva": [
+   {
+    "prob_real": 0.1,
+    "vezes_o_normal": 1.0,
+    "poder_dezena_pre_escolhida": 0.03,
+    "poder_essa_dezena_corrigido_60": 0.0003,
+    "poder_qui2_global": 0.04935
+   },
+   {
+    "prob_real": 0.12,
+    "vezes_o_normal": 1.2,
+    "poder_dezena_pre_escolhida": 0.0546,
+    "poder_essa_dezena_corrigido_60": 0.00065,
+    "poder_qui2_global": 0.04885
+   },
+   {
+    "prob_real": 0.15,
+    "vezes_o_normal": 1.4999999999999998,
+    "poder_dezena_pre_escolhida": 0.1178,
+    "poder_essa_dezena_corrigido_60": 0.0026,
+    "poder_qui2_global": 0.05135
+   },
+   {
+    "prob_real": 0.2,
+    "vezes_o_normal": 2.0,
+    "poder_dezena_pre_escolhida": 0.2827,
+    "poder_essa_dezena_corrigido_60": 0.01825,
+    "poder_qui2_global": 0.07775
+   },
+   {
+    "prob_real": 0.25,
+    "vezes_o_normal": 2.5,
+    "poder_dezena_pre_escolhida": 0.4776,
+    "poder_essa_dezena_corrigido_60": 0.05675,
+    "poder_qui2_global": 0.11925
+   },
+   {
+    "prob_real": 0.3,
+    "vezes_o_normal": 2.9999999999999996,
+    "poder_dezena_pre_escolhida": 0.66795,
+    "poder_essa_dezena_corrigido_60": 0.14175,
+    "poder_qui2_global": 0.1892
+   },
+   {
+    "prob_real": 0.35,
+    "vezes_o_normal": 3.4999999999999996,
+    "poder_dezena_pre_escolhida": 0.8168,
+    "poder_essa_dezena_corrigido_60": 0.27895,
+    "poder_qui2_global": 0.2985
+   },
+   {
+    "prob_real": 0.4,
+    "vezes_o_normal": 4.0,
+    "poder_dezena_pre_escolhida": 0.9077,
+    "poder_essa_dezena_corrigido_60": 0.43885,
+    "poder_qui2_global": 0.42035
+   },
+   {
+    "prob_real": 0.45,
+    "vezes_o_normal": 4.5,
+    "poder_dezena_pre_escolhida": 0.95825,
+    "poder_essa_dezena_corrigido_60": 0.60155,
+    "poder_qui2_global": 0.54805
+   },
+   {
+    "prob_real": 0.5,
+    "vezes_o_normal": 5.0,
+    "poder_dezena_pre_escolhida": 0.98365,
+    "poder_essa_dezena_corrigido_60": 0.76225,
+    "poder_qui2_global": 0.69105
+   },
+   {
+    "prob_real": 0.6,
+    "vezes_o_normal": 5.999999999999999,
+    "poder_dezena_pre_escolhida": 0.99835,
+    "poder_essa_dezena_corrigido_60": 0.94125,
+    "poder_qui2_global": 0.8872
+   }
+  ],
+  "sorteios_necessarios_poder80_bonferroni60": {
+   "0.11": 14558,
+   "0.12": 3701,
+   "0.15": 619,
+   "0.2": 164
+  }
+ },
+ "contexto_mega_sena_completa": {
+  "dezena": 10,
+  "vezes": 365,
+  "concursos": 3099,
+  "esperado": 309.90000000000003,
+  "taxa": 0.11777992900935785,
+  "p_maximo_entre_60_dezenas": 0.031824840875795624,
+  "p_dezena_10_fora_da_virada": 0.0012505125589158024,
+  "nota": "Exploratório, pós-hoc e fora da família BH. Contagem de fonte única, não conferida."
+ }
+}

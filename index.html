@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Painel da Virada</title>
+<meta name="claude:search" content="Painel interativo dos resultados da Mega da Virada desde 2008. Uma cartela verde de 60 números mostra quantas vezes cada um saiu; a pessoa filtra anos, marca e salva jogos, confere acertos, vê o boxplot e simula milhares de sorteios. Também: dashboard de loteria, estatística de números, conferidor de apostas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1712);--ink:light-dark(#10261c,#e8f3ec);--mut:light-dark(#50665b,#9db5a8);--field:light-dark(#0a6b45,#0b4a32);--paper:light-dark(#fff,#13231b);--g:light-dark(#0a6b45,#55d6a0);--ong:light-dark(#fff,#08160f);--line:light-dark(#cfdcd4,#2a4236);--pen:light-dark(#1f3fd6,#9db0ff);--onpen:light-dark(#fff,#0b1445);--soft:light-dark(#e6f2ea,#14291f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2","Nunito Sans",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800}h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}h3{font-size:20px}
+p{margin:0;max-width:66ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1240px;margin:auto;display:grid;gap:22px}
+.field{background:var(--field);color:#fff}.soft{background:var(--soft)}
+.hero{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:start}
+.col{display:grid;gap:18px;align-content:start}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mut{color:var(--mut)}.field .mut{color:#cfe9db}.slip .mut{color:var(--mut)}
+button,select,input{font:700 16px/1.2 "Nunito Sans",system-ui,sans-serif;min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:var(--ink);padding:8px 14px}
+button{cursor:pointer}button:disabled{opacity:.55;cursor:default}
+button.go{background:var(--pen);border-color:var(--pen);color:var(--onpen)}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px}.field :focus-visible{outline-color:#fff}
+label{font-weight:700;display:inline-flex;gap:8px;align-items:center}
+#clock{display:flex;gap:8px}#clock div{background:#00000038;border-radius:12px;padding:8px 4px;flex:1;max-width:88px;text-align:center;font-size:14px}
+#clock b{display:block;font:800 30px/1 "Baloo 2",system-ui;font-variant-numeric:tabular-nums}
+.slip{background:var(--paper);color:var(--ink);border-radius:18px;padding:clamp(12px,2vw,22px);display:grid;gap:14px;box-shadow:0 10px 0 #0000002e}
+#grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px}
+#grid button{position:relative;padding:0;min-height:50px;border-radius:10px;border:1px solid var(--line);font:700 19px/1 "Baloo 2",system-ui;background:color-mix(in oklab,var(--g) var(--p),var(--paper))}
+#grid button.hi{color:var(--ong)}
+#grid button small{display:block;font:600 13px/1 "Nunito Sans",system-ui;margin-top:2px}
+#grid button[aria-pressed=true]{outline:4px solid var(--pen);outline-offset:-1px;z-index:1}
+#grid button[aria-pressed=true]::after{content:"";position:absolute;inset:-5px -5px auto auto;width:16px;height:16px;border-radius:50%;background:var(--pen);border:2px solid var(--paper)}
+.key{display:flex;align-items:center;gap:8px;font-size:14px}.key i{width:110px;height:12px;border-radius:6px;border:1px solid var(--line);background:linear-gradient(90deg,var(--paper),var(--g))}
+#info{min-height:3em}
+.balls{display:flex;flex-wrap:wrap;gap:6px}
+.balls span{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:700 18px/1 "Baloo 2",system-ui;border:2px solid var(--g);background:var(--paper);color:var(--ink)}
+.balls span.on{background:var(--g);color:var(--ong)}.balls span.no{border:2px dashed currentColor;background:none;color:inherit;opacity:.6}
+.field .balls span:not(.no){background:#fff;color:#10261c;border-color:#fff}
+.pop span{animation:pop .4s backwards}@keyframes pop{from{transform:scale(0)}}
+#games{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:0 32px}
+#games li{border-top:2px solid var(--line);padding:14px 0;display:grid;gap:8px}
+#games li.win{border-color:var(--pen)}
+#games .top{display:flex;justify-content:space-between;align-items:center;gap:8px}#games strong{font:700 18px "Baloo 2",system-ui}
+#games button{min-height:44px;border:0;background:none;color:var(--mut);text-decoration:underline;padding:4px 8px}
+#games .hit{font-weight:800;color:var(--pen)}
+input[type=checkbox]{width:22px;height:22px;min-height:0;accent-color:var(--pen)}
+.nums{display:flex;flex-wrap:wrap;gap:clamp(18px,4vw,52px)}.nums div{font-size:15px;color:var(--mut)}.nums b{display:block;font:800 clamp(32px,4vw,46px)/1 "Baloo 2",system-ui;color:var(--ink);font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}svg{display:block;width:100%;overflow:visible}svg text{fill:var(--ink);font:600 13px "Nunito Sans",system-ui}svg .m{fill:var(--mut)}
+#map{min-width:920px}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;border-radius:8px;font-weight:700;font-size:14px;max-width:240px}
+#toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:8;background:var(--ink);color:var(--bg);padding:8px 8px 8px 16px;border-radius:14px;display:flex;gap:10px;align-items:center;width:max-content;max-width:calc(100vw - 32px);font-weight:700}
+#toast span{padding:8px 0}#toast button{min-height:40px}
+.bars{display:grid;gap:6px}.bars div{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center;font-size:15px}.bars i{height:20px;border-radius:0 4px 4px 0;background:var(--line)}.bars .me i{background:var(--g)}.bars .me{font-weight:800}.bars u{text-decoration:none;display:block}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:700;padding:10px 0}
+#off input{width:62px;text-align:center;padding:8px 4px}
+@media(max-width:900px){.hero,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){#grid{grid-template-columns:repeat(6,minmax(0,1fr))}.balls span{width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><script>
+/* Versão local: guarda os dados neste navegador (localStorage) no lugar do banco online. */
+{const K='painel-virada-v1',seed={"sorteios/1035":{"ano":2008,"concurso":1035,"data":"2008-12-31","dezenas":[1,11,26,51,59,60],"ganhadores":0,"premio":37025110.94},"sorteios/1140":{"ano":2009,"concurso":1140,"data":"2009-12-31","dezenas":[10,27,40,46,49,58],"ganhadores":2,"premio":144901494.92},"sorteios/1245":{"ano":2010,"concurso":1245,"data":"2010-12-31","dezenas":[2,10,34,37,43,50],"ganhadores":4,"premio":194395200.04},"sorteios/1350":{"ano":2011,"concurso":1350,"data":"2011-12-31","dezenas":[3,4,29,36,45,55],"ganhadores":5,"premio":177617487.6},"sorteios/1455":{"ano":2012,"concurso":1455,"data":"2012-12-31","dezenas":[14,32,33,36,41,52],"ganhadores":3,"premio":244784099.16},"sorteios/1560":{"ano":2013,"concurso":1560,"data":"2013-12-31","dezenas":[20,30,36,38,47,53],"ganhadores":4,"premio":224677860.08},"sorteios/1665":{"ano":2014,"concurso":1665,"data":"2014-12-31","dezenas":[1,5,11,16,20,56],"ganhadores":4,"premio":263295552.64},"sorteios/1775":{"ano":2015,"concurso":1775,"data":"2015-12-31","dezenas":[2,18,31,42,51,56],"ganhadores":6,"premio":246533514.3},"sorteios/1890":{"ano":2016,"concurso":1890,"data":"2016-12-31","dezenas":[5,11,22,24,51,53],"ganhadores":6,"premio":220948549.32},"sorteios/2000":{"ano":2017,"concurso":2000,"data":"2017-12-31","dezenas":[3,6,10,17,34,37],"ganhadores":17,"premio":306718743.68},"sorteios/2110":{"ano":2018,"concurso":2110,"data":"2018-12-31","dezenas":[5,10,12,18,25,33],"ganhadores":52,"premio":302536382.72},"sorteios/2220":{"ano":2019,"concurso":2220,"data":"2019-12-31","dezenas":[3,35,38,40,57,58],"ganhadores":4,"premio":304213838.64},"sorteios/2330":{"ano":2020,"concurso":2330,"data":"2020-12-31","dezenas":[17,20,22,35,41,42],"ganhadores":2,"premio":325250216.44},"sorteios/2440":{"ano":2021,"concurso":2440,"data":"2021-12-31","dezenas":[12,15,23,32,33,46],"ganhadores":2,"premio":378124727.48},"sorteios/2550":{"ano":2022,"concurso":2550,"data":"2022-12-31","dezenas":[4,5,10,34,58,59],"ganhadores":5,"premio":541969966.29},"sorteios/2670":{"ano":2023,"concurso":2670,"data":"2023-12-31","dezenas":[21,24,33,41,48,56],"ganhadores":5,"premio":588891021.22},"sorteios/2810":{"ano":2024,"concurso":2810,"data":"2024-12-31","dezenas":[1,17,19,29,50,57],"ganhadores":8,"premio":635486165.38},"sorteios/2955":{"ano":2025,"concurso":2955,"data":"2026-01-01","dezenas":[9,13,21,32,33,59],"ganhadores":6,"premio":1091357286.52},"jogos/estudo-01":{"dezenas":[5,10,17,32,33,59],"ordem":1,"origem":"estudo","apostado":false,"principal":true},"jogos/estudo-02":{"dezenas":[3,10,17,32,41,56],"ordem":2,"origem":"estudo","apostado":false,"principal":false},"jogos/estudo-03":{"dezenas":[3,10,17,20,51,59],"ordem":3,"origem":"estudo","apostado":false,"principal":false},"jogos/estudo-04":{"dezenas":[1,5,10,20,36,58],"ordem":4,"origem":"estudo","apostado":false,"principal":false},"jogos/estudo-05":{"dezenas":[3,11,32,33,36,41],"ordem":5,"origem":"estudo","apostado":false,"principal":false},"jogos/estudo-06":{"dezenas":[3,5,10,33,36,56],"ordem":6,"origem":"estudo","apostado":false,"principal":false},"jogos/estudo-07":{"dezenas":[1,17,36,41,51,56],"ordem":7,"origem":"estudo","apostado":false,"principal":false},"jogos/estudo-08":{"dezenas":[1,11,32,51,56,58],"ordem":8,"origem":"estudo","apostado":false,"principal":false},"jogos/estudo-09":{"dezenas":[5,10,17,34,36,51],"ordem":9,"origem":"estudo","apostado":false,"principal":false},"jogos/estudo-10":{"dezenas":[5,11,17,33,36,58],"ordem":10,"origem":"estudo","apostado":false,"principal":false}};let S;try{S=JSON.parse(localStorage.getItem(K))}catch{}
+S={...(S&&typeof S==='object'?S:seed)};for(const k in seed)if(k.startsWith('sorteios/'))S[k]=seed[k];const L=[];
+const snap=c=>({docs:Object.keys(S).filter(k=>k.startsWith(c+'/')).map(k=>({id:k.slice(c.length+1),exists:true,data:()=>S[k]})),metadata:{fromCache:false}});
+const put=N=>{localStorage.setItem(K,JSON.stringify(N));S=N;L.forEach(([c,f])=>f(snap(c)))};
+const doc=p=>({set:async d=>put({...S,[p]:d}),update:async d=>put({...S,[p]:{...S[p],...d}}),delete:async()=>{const N={...S};delete N[p];put(N)}});
+addEventListener('storage',e=>{if(e.key===K&&e.newValue){S=JSON.parse(e.newValue);L.forEach(([c,f])=>f(snap(c)))}});
+window.claude={use:async()=>({doc,collection:c=>({doc:i=>doc(c+'/'+(i||'meu-'+Date.now().toString(36)+Math.random().toString(36).slice(2,7))),onSnapshot:f=>{L.push([c,f]);setTimeout(()=>f(snap(c)),0)}})})}}
+</script></head><body>
+
+<section class="band field"><div class="in hero">
+ <div class="col">
+  <h1>Mega da Virada, número por número</h1>
+  <p id="lead">Carregando os sorteios…</p>
+  <div class="col" style="gap:8px"><p id="when" style="font-weight:700">Faltam para o sorteio (1º de janeiro de 2027, 11h de Brasília)</p><div id="clock"></div><p class="mut" id="dead"></p></div>
+  <div class="col" style="gap:12px"><h3>Seu jogo</h3>
+   <div class="balls" id="pick"></div><p id="pickinfo" class="mut" aria-live="polite"></p>
+   <div class="row"><button class="go" id="save" disabled>Salvar jogo</button><button id="lucky">Surpresinha</button><button id="hot">Entre os que mais saíram</button><button id="clear">Limpar</button></div></div>
+ </div>
+ <div class="slip">
+  <div class="row" style="justify-content:space-between"><div class="row"><label>De <select id="from"></select></label><label>até <select id="to"></select></label></div><div class="key"><span>saiu menos</span><i></i><span>mais</span></div></div>
+  <div id="grid" role="group" aria-label="Cartela de 60 números"></div>
+  <p id="info" class="mut" aria-live="polite">Toque nos números para montar seu jogo e ver em que anos cada um saiu.</p>
+ </div>
+</div></section>
+
+<section class="band"><div class="in">
+ <h2>Meus jogos</h2>
+ <div class="nums" id="gsum"></div>
+ <div class="row"><label>Conferir com <select id="src"></select></label><button class="go" id="draw">Sortear agora</button><span id="drawn" class="balls"></span></div>
+ <p id="res" aria-live="polite" class="mut">Escolha um ano passado ou faça um sorteio de mentirinha para ver quantos números você acertaria.</p>
+ <ul id="games"></ul>
+ <form id="off" class="col" style="gap:10px"><h3>Resultado oficial de 2026</h3><p class="mut" id="offmsg"></p><div class="row" id="offin"></div></form>
+</div></section>
+
+<section class="band soft"><div class="in">
+ <h2>Todos os sorteios, ano a ano</h2>
+ <p class="mut">Cada bolinha é um número sorteado. As barras no alto somam as aparições; a linha tracejada é o esperado pelo acaso. Os números do seu jogo ficam em azul.</p>
+ <div class="scroll" tabindex="0" aria-label="Mapa de sorteios"><svg id="map" role="img" aria-label="Números sorteados em cada ano"></svg></div>
+ <details><summary>Ver em tabela</summary><table><thead><tr><th>Edição</th><th>Números</th><th>Ganhadores</th></tr></thead><tbody id="tb"></tbody></table></details>
+</div></section>
+
+<section class="band"><div class="in">
+ <h2>Média, mediana, moda e boxplot</h2>
+ <div class="nums" id="stats"></div>
+ <svg id="box" role="img" aria-label="Boxplot dos números sorteados"></svg>
+ <p id="boxtxt"></p>
+</div></section>
+
+<section class="band soft"><div class="in two">
+ <div class="col"><h2>O campeão é só sorte?</h2><p id="lucktxt"></p><div class="bars" id="luck"></div></div>
+ <div class="col"><h2>E se você jogasse por um milhão de anos?</h2><p>Aposta todos os seus jogos salvos em uma Mega da Virada por ano, em sorteios simulados.</p>
+  <div class="row"><button class="go" id="sim">Simular 1 milhão de anos</button><button id="simz">Zerar</button></div><div class="nums" id="simout" aria-live="polite"></div></div>
+</div></section>
+
+<section class="band field"><div class="in two">
+ <div class="col"><h2>O que o estudo concluiu</h2><p>De 2008 a 2025, nenhum dos 17 testes encontrou padrão. Apostar sempre nos mais frequentes teria rendido 0,54 acerto por jogo, contra 0,60 do acaso.</p></div>
+ <div class="col"><p>Toda aposta simples tem a mesma chance: 1 em 50.063.860. Jogue pela diversão, com um valor que não faça falta.</p><p class="mut">Painel pessoal, sem vínculo com a Caixa. Os jogos que você salvar ficam só no seu navegador. Resultados conferidos em <a style="color:inherit" href="https://www.somatematica.com.br/megaVirada.php">Só Matemática</a>, <a style="color:inherit" href="https://www.nsctotal.com.br/noticias/todos-os-premios-e-ganhadores-da-mega-da-virada">NSC Total</a> e outras fontes.</p></div>
+</div></section>
+<div id="tip" hidden></div><div id="toast" role="status" hidden></div>
+
+<script>
+{
+const $=i=>document.getElementById(i),pad=n=>String(n).padStart(2,'0'),br=(n,d=0)=>n.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const DRAW=Date.parse('2027-01-01T11:00:00-03:00'),DEAD=Date.parse('2026-12-31T22:00:00-03:00'),ODDS=50063860,PRICE=6;
+let draws=[],games=[],pick=[],from=0,to=0,check=null,db=null,loaded=false,gLoaded=false,focus=0,busy=false,undo=null,toastT,simS={n:0,cost:0,q4:0,q5:0,q6:0},running=false,luckKey='';
+const clean=a=>{const s=[...new Set((Array.isArray(a)?a:[]).filter(n=>Number.isInteger(n)&&n>0&&n<61))].sort((x,y)=>x-y);return s.length===6?s:null};
+const rnd=()=>{const s=new Set;while(s.size<6)s.add(1+Math.floor(Math.random()*60));return[...s].sort((a,b)=>a-b)};
+const balls=(a,hit=[])=>a.map((n,i)=>`<span class="${hit.includes(n)?'on':''}" style="animation-delay:${i*.12}s">${pad(n)}</span>`).join('');
+const view=()=>draws.filter(d=>d.ano>=from&&d.ano<=to);
+const freq=v=>{const f=Array(61).fill(0);v.forEach(d=>d.dezenas.forEach(n=>f[n]++));return f};
+const q=(a,p)=>{const h=(a.length-1)*p,l=Math.floor(h);return a[l]+(h-l)*((a[l+1]??a[l])-a[l])};
+const toast=(t,b,fn)=>{const e=$('toast');e.replaceChildren();const s=document.createElement('span');s.textContent=t;e.append(s);if(b){const k=document.createElement('button');k.textContent=b;k.onclick=()=>{e.hidden=true;fn()};e.append(k)}e.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>e.hidden=true,7000)};
+const write=async(fn,ok)=>{if(!db){toast('Sem conexão com o banco de dados. Nada foi salvo.');return false}if(busy)return false;busy=true;try{await fn();if(ok)toast(ok);return true}catch(e){toast('Não consegui salvar. Só quem pode editar o painel muda os dados; tente de novo.');return false}finally{busy=false}};
+
+$('grid').innerHTML=Array.from({length:60},(_,i)=>`<button type="button" id="n${i+1}" data-n="${i+1}" aria-pressed="false"></button>`).join('');
+$('offin').innerHTML=Array.from({length:6},(_,i)=>`<input id="o${i}" inputmode="numeric" maxlength="2" autocomplete="off" aria-label="${i+1}º número">`).join('')+'<button class="go" id="offgo">Salvar resultado</button>';
+
+const yearsOf=n=>view().filter(d=>d.dezenas.includes(n)).map(d=>d.ano);
+const info=n=>{const y=yearsOf(n);$('info').innerHTML=`<b style="color:var(--ink)">${pad(n)}</b> ${y.length?`saiu ${y.length} ${y.length>1?'vezes':'vez'}: ${y.join(', ')}.`:'nunca saiu neste período.'}`};
+function drawPick(){
+  $('pick').innerHTML=Array.from({length:6},(_,i)=>pick[i]?`<span>${pad(pick[i])}</span>`:'<span class="no"></span>').join('');
+  for(let n=1;n<61;n++)$('n'+n).setAttribute('aria-pressed',pick.includes(n));
+  $('save').disabled=pick.length<6||!gLoaded;
+  let t=pick.length<6?`Faltam ${6-pick.length} ${pick.length===5?'número':'números'}. Marque na cartela ou deixe a sorte escolher.`:'';
+  if(pick.length===6){const b=draws.map(d=>[d.dezenas.filter(n=>pick.includes(n)).length,d.ano]).sort((a,b)=>b[0]-a[0]||b[1]-a[1])[0];
+    t=`Soma ${pick.reduce((a,b)=>a+b)}, ${pick.filter(n=>n%2===0).length} pares.`+(b?` Melhor resultado no passado: ${b[0]} ${b[0]===1?'acerto':'acertos'}${b[0]?`, em ${b[1]}`:''}.`:'')}
+  $('pickinfo').textContent=t;drawMap()}
+function drawGrid(){const f=freq(view()),mx=Math.max(1,...f);
+  for(let n=1;n<61;n++){const b=$('n'+n),r=f[n]/mx;b.style.setProperty('--p',(r>=.75?Math.round(80+r*20):Math.round(r*100))+'%');b.className=r>=.75?'hi':'';b.innerHTML=`<span>${pad(n)}<small>${f[n]}x</small></span>`;b.setAttribute('aria-label',`${n}, saiu ${f[n]} vezes`)}
+  if(focus)info(focus)}
+function drawLead(){const v=view(),f=freq(v),mx=Math.max(...f);if(!v.length)return;
+  const top=f.map((c,n)=>c===mx&&n?pad(n):0).filter(Boolean);
+  $('lead').textContent=`Em ${v.length} ${v.length>1?'sorteios':'sorteio'} (${from===to?from:`${from} a ${to}`}), ${top.length>1?'os que mais saíram foram':'o que mais saiu foi o'} ${top.length>6?`${top.length} números empatados`:top.length>1?top.slice(0,-1).join(', ')+' e '+top.at(-1):top[0]}, com ${mx} ${mx>1?'vezes':'vez'}${top.length>1?' cada':''}.`}
+function drawMap(){const v=view(),f=freq(v),s=$('map');if(!v.length){s.innerHTML='';return}
+  const W=Math.max(920,s.parentNode.clientWidth),L=44,c=(W-L-8)/60,R=19,T=112,H=T+v.length*R+26,mx=Math.max(3,...f),x=n=>L+(n-.5)*c,h=k=>k/mx*78,e=v.length/10;s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';let o='';
+  for(let n=1;n<61;n++){const p=pick.includes(n),col=p?'var(--pen)':'var(--g)';
+    if(p)o+=`<rect x="${x(n)-c/2}" y="${T-6}" width="${c}" height="${v.length*R+6}" fill="var(--pen)" opacity=".12"/>`;
+    o+=`<rect x="${x(n)-c/2+1}" y="${98-h(f[n])}" width="${c-2}" height="${h(f[n])}" rx="2" fill="${col}"/><rect x="${x(n)-c/2}" y="14" width="${c}" height="84" fill="transparent" data-tip="${pad(n)}: ${f[n]} ${f[n]===1?'vez':'vezes'}"/>`;
+    if(n%5===0||n===1)o+=`<text class="m" x="${x(n)}" y="${H-6}" text-anchor="middle">${n}</text>`}
+  o+=`<line x1="${L}" x2="${W-8}" y1="${98-h(e)}" y2="${98-h(e)}" stroke="var(--ink)" stroke-dasharray="5 4" pointer-events="none"/><text x="${L-6}" y="${98-h(e)+4}" text-anchor="end">${br(e,1)}</text>`;
+  v.forEach((d,i)=>{const y=T+i*R+8;o+=`<line x1="${L}" x2="${W-8}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${L-6}" y="${y+4}" text-anchor="end">${d.ano}</text>`;
+    d.dezenas.forEach(n=>o+=`<circle cx="${x(n)}" cy="${y}" r="6.5" fill="${pick.includes(n)?'var(--pen)':'var(--g)'}" stroke="var(--soft)" stroke-width="2"/><circle cx="${x(n)}" cy="${y}" r="10" fill="transparent" data-tip="${d.ano}: número ${pad(n)}"/>`)});
+  s.innerHTML=o}
+function drawTable(){$('tb').innerHTML=view().slice().reverse().map(d=>`<tr><td>${d.ano}</td><td>${d.dezenas.map(pad).join(' ')}</td><td>${d.ganhadores==null?'':d.ganhadores||'acumulou'}</td></tr>`).join('')}
+function drawBox(){const v=view(),a=v.flatMap(d=>d.dezenas).sort((x,y)=>x-y),s=$('box');if(!a.length){s.innerHTML='';return}
+  const f=freq(v),mx=Math.max(...f),mo=f.map((c,n)=>c===mx&&n?pad(n):0).filter(Boolean),mean=a.reduce((x,y)=>x+y)/a.length,[q1,md,q3]=[.25,.5,.75].map(p=>q(a,p)),i=1.5*(q3-q1),lo=a.find(n=>n>=q1-i),hi=a.findLast(n=>n<=q3+i);
+  const f2=n=>br(n,Number.isInteger(n)?0:2).replace(/,(\d)0$/,',$1');
+  $('stats').innerHTML=[['Média',f2(mean)],['Mediana',f2(md)],['Moda',mo.length>3?`${mo.length} números`:mo.join(' e ')],['Metade central',`${f2(q1)} a ${f2(q3)}`]].map(([l,b])=>`<div><b>${b}</b>${l}</div>`).join('');
+  const W=s.clientWidth||600,X=n=>14+(n-1)/59*(W-28),H=214;s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';
+  let o=`<line x1="${X(lo)}" x2="${X(hi)}" y1="66" y2="66" stroke="var(--g)" stroke-width="3"/>`;
+  [lo,hi].forEach(n=>o+=`<line x1="${X(n)}" x2="${X(n)}" y1="48" y2="84" stroke="var(--g)" stroke-width="3"/>`);
+  o+=`<rect x="${X(q1)}" y="32" width="${X(q3)-X(q1)}" height="68" rx="4" fill="var(--soft)" stroke="var(--g)" stroke-width="3" data-tip="Caixa: de ${f2(q1)} a ${f2(q3)}"/><line x1="${X(md)}" x2="${X(md)}" y1="32" y2="100" stroke="var(--g)" stroke-width="6" data-tip="Mediana: ${f2(md)}"/><path d="M${X(mean)} 57l9 9-9 9-9-9z" fill="var(--pen)" data-tip="Média: ${f2(mean)}"/>`;
+  const right=md>=mean;o+=`<text x="${X(md)+(right?-2:2)}" y="20" text-anchor="${right?'start':'end'}">mediana ${f2(md)}</text><text x="${X(mean)+(right?-2:2)}" y="118" text-anchor="${right?'end':'start'}">média ${f2(mean)}</text>`;
+  const k={};a.forEach(n=>{k[n]=(k[n]||0)+1;o+=`<circle cx="${X(n)}" cy="${188-(k[n]-1)*10}" r="4" fill="${n<lo||n>hi?'var(--pen)':'var(--g)'}"/>`});
+  Object.keys(k).forEach(n=>o+=`<rect x="${X(+n)-6}" y="126" width="12" height="66" fill="transparent" data-tip="${pad(n)}: ${k[n]} ${k[n]===1?'vez':'vezes'}"/>`);
+  [1,10,20,30,40,50,60].forEach(n=>o+=`<text class="m" x="${X(n)}" y="211" text-anchor="middle">${n}</text>`);s.innerHTML=o;
+  const out=a.filter(n=>n<lo||n>hi).length;
+  $('boxtxt').textContent=`Metade dos números sorteados está dentro da caixa, de ${f2(q1)} a ${f2(q3)}. A linha grossa é a mediana e o losango azul é a média. As linhas laterais vão de ${lo} a ${hi}${out?`, com ${out} ${out>1?'valores':'valor'} fora delas`:', sem valores estranhos'}. Num sorteio justo, a caixa iria de 15,75 a 45,25.`}
+function drawLuck(){const v=view(),n=v.length;if(!n)return;const real=Math.max(...freq(v)),N=4000,key=n+'/'+real;if(key===luckKey)return;luckKey=key;const c={};
+  for(let i=0;i<N;i++){const f=new Uint8Array(61);let m=0;for(let j=0;j<n;j++)for(const k of rnd())if(++f[k]>m)m=f[k];c[m]=(c[m]||0)+1}
+  const ks=[...new Set([...Object.keys(c).map(Number),real])].filter(k=>k===real||c[k]/N>=.005).sort((a,b)=>a-b),mx=Math.max(...Object.values(c)),ge=Object.entries(c).reduce((s,[k,x])=>s+(+k>=real?x:0),0)/N;
+  $('lucktxt').textContent=`Simulamos ${br(N)} histórias honestas de ${n} ${n>1?'sorteios':'sorteio'}. Em ${br(ge*100)}% delas, algum número saiu ${real} ${real>1?'vezes':'vez'} ou mais, como na história real.${ge>.05?' O campeão não prova nada.':' Isso é raro, mas pode acontecer.'}`;
+  $('luck').innerHTML=ks.map(k=>`<div class="${k===real?'me':''}"><span>${k} ${k>1?'vezes':'vez'}${k===real?' (real)':''}</span><u><i style="display:block;width:${(c[k]||0)/mx*100}%"></i></u><span>${br((c[k]||0)/N*100)}%</span></div>`).join('')}
+const NAME={6:'Sena!',5:'Quina!',4:'Quadra!'};
+function drawGames(){
+  const uniq=new Set(games.map(g=>g.dezenas.join())).size,ap=games.filter(g=>g.apostado).length;
+  $('gsum').innerHTML=[[games.length,games.length===1?'jogo salvo':'jogos salvos'],['R$ '+br(games.length*PRICE),'para apostar todos'],[ap,ap===1?'já apostado':'já apostados'],[uniq?'1 em '+br(Math.round(ODDS/uniq)):'0','chance de sena com todos']].map(([b,l])=>`<div><b>${b}</b>${l}</div>`).join('');
+  $('games').innerHTML=games.length?games.map((g,i)=>{const h=check?g.dezenas.filter(n=>check.includes(n)).length:0;return`<li class="${h>3?'win':''}"><div class="top"><strong>${g.principal?'Jogo principal':'Jogo '+(i+1)}</strong>${check?`<span class="${h>3?'hit':'mut'}">${NAME[h]||`${h} ${h===1?'acerto':'acertos'}`}</span>`:''}</div><div class="balls">${balls(g.dezenas,check||[])}</div><div class="top"><label><input type="checkbox" id="ap${i}" data-ap="${i}" ${g.apostado?'checked':''}> Já apostei</label><button type="button" data-del="${i}" aria-label="Apagar jogo ${i+1}">Apagar</button></div></li>`}).join(''):`<li>${gLoaded?'Nenhum jogo salvo ainda. Monte o primeiro na cartela.':'Carregando seus jogos…'}</li>`;
+  $('sim').disabled=!games.length||running}
+function setCheck(a,label){check=a;$('drawn').innerHTML=a?balls(a,a):'';$('drawn').className='balls pop';drawGames();
+  if(!a){$('res').textContent='Sorteio de mentirinha: aperte o botão e veja quantos você acertaria.';return}
+  const h=games.map(g=>g.dezenas.filter(n=>a.includes(n)).length),m=Math.max(0,...h);
+  $('res').textContent=`${label}: ${m>3?`${NAME[m].slice(0,-1).toLowerCase()} em ${h.filter(x=>x===m).length} ${h.filter(x=>x===m).length>1?'jogos':'jogo'}!`:m?`seu melhor jogo teria ${m} ${m>1?'acertos':'acerto'}. O prêmio começa na quadra.`:'nenhum acerto desta vez.'}`}
+const onSrc=()=>{const v=$('src').value,d=draws.find(d=>d.ano==v);$('draw').hidden=!!d;setCheck(d?d.dezenas:null,d?`Sorteio de ${d.ano}`:'')};
+function all(){drawLead();drawGrid();drawPick();drawTable();drawBox();drawLuck()}
+function gotDraws(){const y=draws.map(d=>d.ano),a=y[0],b=y.at(-1),wasEnd=!to||to===+($('to').lastElementChild?.value||0);
+  if(!from||!y.includes(from))from=a;if(wasEnd||!y.includes(to))to=b;
+  for(const i of['from','to'])$(i).innerHTML=y.map(k=>`<option>${k}</option>`).join('');$('from').value=from;$('to').value=to;
+  const s=$('src').value;$('src').innerHTML='<option value="">sorteio de mentirinha</option>'+y.slice().reverse().map(k=>`<option value="${k}">${k}</option>`).join('');$('src').value=y.includes(+s)?s:'';
+  const r=draws.find(d=>d.ano===2026);if(r&&!$('offin').contains(document.activeElement))r.dezenas.forEach((n,i)=>$('o'+i).value=pad(n));$('offgo').textContent=r?'Corrigir resultado':'Salvar resultado';
+  if(s&&y.includes(+s))onSrc();all()}
+function tick(){const n=Date.now(),s=Math.max(0,Math.floor((DRAW-n)/1e3)),done=n>=DRAW;
+  $('clock').hidden=done;$('clock').innerHTML=[[Math.floor(s/86400),'dias'],[Math.floor(s/3600)%24,'horas'],[Math.floor(s/60)%60,'min'],[s%60,'seg']].map(([a,b])=>`<div><b>${pad(a)}</b>${b}</div>`).join('');
+  $('when').textContent=done?'O sorteio de 1º de janeiro de 2027 já passou.':'Faltam para o sorteio (1º de janeiro de 2027, 11h de Brasília)';
+  $('dead').textContent=done?'Digite o resultado em "Meus jogos" para conferir.':n<DEAD?'Apostas até as 22h de 31 de dezembro. Aposta simples: R$ 6.':'As apostas simples já encerraram. Boa sorte!';
+  $('offgo').disabled=!done;$('offmsg').textContent=done?'Digite os seis números do concurso 3100. Todos os gráficos e jogos se atualizam.':'Liberado depois do sorteio, em 1º de janeiro às 11h. Ao salvar, os gráficos e os jogos se atualizam.'}
+
+$('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;const n=+b.dataset.n;focus=n;if(pick.includes(n))pick=pick.filter(x=>x!==n);else if(pick.length<6)pick=[...pick,n].sort((a,b)=>a-b);else toast('Seu jogo já tem 6 números. Tire um para trocar.');info(n);drawPick()};
+$('clear').onclick=()=>{pick=[];drawPick()};
+$('lucky').onclick=()=>{pick=rnd();drawPick()};
+$('hot').onclick=()=>{const f=freq(view()),o=[];f.forEach((c,n)=>{if(n)o.push([n,c])});o.sort((a,b)=>b[1]-a[1]);const cut=o[15][1]||1,p=o.filter(x=>x[1]>=cut),s=[];while(s.length<6&&p.length){let r=Math.random()*p.reduce((a,x)=>a+x[1],0),i=0;while(i<p.length-1&&(r-=p[i][1])>0)i++;s.push(p.splice(i,1)[0][0])}pick=s.sort((a,b)=>a-b);drawPick()};
+$('save').onclick=async()=>{const d=[...pick];if(d.length<6)return;if(games.some(g=>g.dezenas.join()===d.join())){toast('Esse jogo já está salvo.');return}
+  const ordem=Math.max(0,...games.map(g=>g.ordem))+1;if(await write(()=>db.collection('jogos').doc().set({dezenas:d,ordem,origem:'meu',apostado:false}),'Jogo salvo em "Meus jogos".')){pick=[];drawPick()}};
+$('from').onchange=$('to').onchange=e=>{from=+$('from').value;to=+$('to').value;if(from>to){if(e.target.id==='from')to=from;else from=to;$('from').value=from;$('to').value=to}all()};
+$('src').onchange=onSrc;$('draw').onclick=()=>setCheck(rnd(),'Sorteio de mentirinha');
+$('games').onchange=async e=>{const g=games[e.target.dataset.ap];if(g&&!await write(()=>db.doc('jogos/'+g.id).update({apostado:e.target.checked})))drawGames()};
+$('games').onclick=async e=>{const g=games[e.target.dataset.del];if(!g)return;const{id,...body}=g;if(await write(()=>db.doc('jogos/'+id).delete()))toast('Jogo apagado.','Desfazer',()=>write(()=>db.doc('jogos/'+id).set(body),'Jogo de volta.'))};
+$('off').onsubmit=async e=>{e.preventDefault();if(Date.now()<DRAW)return;const a=clean([0,1,2,3,4,5].map(i=>+$('o'+i).value));if(!a){toast('Preencha seis números diferentes, de 1 a 60.');return}
+  if(await write(()=>db.doc('sorteios/3100').set({ano:2026,concurso:3100,data:'2027-01-01',dezenas:a}),'Resultado salvo.')){$('src').value='2026';onSrc()}};
+const drawSim=()=>$('simout').innerHTML=[[br(simS.n),'anos simulados'],['R$ '+br(simS.cost),'gastos'],[br(simS.q4),'quadras'],[br(simS.q5),'quinas'],[br(simS.q6),'senas']].map(([b,l])=>`<div><b>${b}</b>${l}</div>`).join('');
+$('simz').onclick=()=>{if(!running){simS={n:0,cost:0,q4:0,q5:0,q6:0};drawSim()}};
+$('sim').onclick=()=>{if(running||!games.length)return;running=true;$('sim').disabled=true;const G=games.map(g=>g.dezenas),m=new Uint8Array(61);let left=1e6;
+  const step=()=>{for(let i=0;i<2e4;i++){const s=[];while(s.length<6){const n=1+Math.floor(Math.random()*60);if(!m[n]){m[n]=1;s.push(n)}}
+      for(const g of G){const h=m[g[0]]+m[g[1]]+m[g[2]]+m[g[3]]+m[g[4]]+m[g[5]];if(h>3)simS['q'+h]++}for(const n of s)m[n]=0}
+    left-=2e4;simS.n+=2e4;simS.cost+=2e4*G.length*PRICE;drawSim();if(left>0)setTimeout(step,16);else{running=false;$('sim').disabled=false}};step()};
+const tip=e=>{const t=e.target.closest?.('[data-tip]'),b=$('tip');b.hidden=!t;if(t){b.textContent=t.dataset.tip;b.style.left=Math.max(4,Math.min(innerWidth-b.offsetWidth-8,e.clientX+12))+'px';b.style.top=Math.max(4,e.clientY-44)+'px'}};
+document.addEventListener('pointermove',tip);document.addEventListener('pointerdown',tip);document.addEventListener('scroll',()=>$('tip').hidden=true,true);
+
+const boxRO=new ResizeObserver(()=>{if(loaded){drawBox();drawMap()}});boxRO.observe($('box').parentNode);
+const start=s=>{if(Array.isArray(s?.pick)){pick=s.pick.filter(n=>Number.isInteger(n)&&n>0&&n<61).slice(0,6);from=s.from||0;to=s.to||0}drawPick();drawGames();drawSim();tick();setInterval(tick,1000)};
+window.claude?.hot?.snapshot?.(()=>({pick,from,to}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+const fail=()=>{if(!loaded)$('lead').textContent='Não consegui abrir o banco de dados. Entre na sua conta e recarregue a página.'};
+const timer=setTimeout(fail,10000);
+(async()=>{db=await(window.claude?.use?.('db')??null);if(!db){fail();return}
+  db.collection('sorteios').onSnapshot(s=>{const a=s.docs.map(x=>{const d=x.data(),z=clean(d.dezenas);return z&&Number.isInteger(d.ano)?{ano:d.ano,dezenas:z,ganhadores:Number.isInteger(d.ganhadores)?d.ganhadores:null}:null}).filter(Boolean).sort((a,b)=>a.ano-b.ano);
+    if(a.length){clearTimeout(timer);loaded=true;draws=a;gotDraws()}else if(!s.metadata.fromCache){clearTimeout(timer);$('lead').textContent='O banco de dados ainda não tem sorteios.'}},fail);
+  db.collection('jogos').onSnapshot(s=>{if(s.metadata.fromCache&&!s.docs.length)return;gLoaded=true;games=s.docs.map(x=>{const d=x.data(),z=clean(d.dezenas);return z?{id:x.id,dezenas:z,ordem:Number(d.ordem)||0,origem:d.origem==='estudo'?'estudo':'meu',apostado:d.apostado===true,principal:d.principal===true}:null}).filter(Boolean).sort((a,b)=>a.ordem-b.ordem);drawGames();$('save').disabled=pick.length<6},()=>toast('Não consegui carregar os jogos.'));
+})().catch(fail);
+}
+</script></body></html>
